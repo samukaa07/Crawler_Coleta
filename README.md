@@ -146,10 +146,10 @@ O parser tenta extrair dados em ordem de riqueza:
          RESUMO FINAL DA COLETA
 ========================================
 Total de URLs     : 1000
-Sucessos          : 961
-Falhas/Nao achado : 39
-Taxa de sucesso   : 96.1%
-Tempo total       : 342s
+Sucessos          : 934
+Falhas/Nao achado : 66
+Taxa de sucesso   : 93.4%
+Tempo total       : 179s
 Arquivo de saida  : output/products_output.csv
 ========================================
 ```
