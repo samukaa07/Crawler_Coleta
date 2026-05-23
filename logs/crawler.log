@@ -1,0 +1,945 @@
+2026-05-22 20:46:33 [ INFO] o.e.c.CrawlerColetaApplication - Starting CrawlerColetaApplication using Java 17.0.3 with PID 23340 (C:\Users\Usuario\IdeaProjects\Crawler_Coleta\target\classes started by Usuario in C:\Users\Usuario\IdeaProjects\Crawler_Coleta)
+2026-05-22 20:46:33 [ INFO] o.e.c.CrawlerColetaApplication - No active profile set, falling back to 1 default profile: "default"
+2026-05-22 20:46:36 [ INFO] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-05-22 20:46:36 [ INFO] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-05-22 20:46:36 [ INFO] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-05-22 20:46:36 [ INFO] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.31]
+2026-05-22 20:46:36 [ INFO] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-05-22 20:46:36 [ INFO] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 3199 ms
+2026-05-22 20:46:37 [ INFO] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-05-22 20:46:37 [ INFO] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-05-22 20:46:37 [ INFO] o.e.c.CrawlerColetaApplication - Started CrawlerColetaApplication in 6.244 seconds (process running for 8.386)
+2026-05-22 20:46:37 [ INFO] o.e.c.CrawlerColetaApplication - Iniciando Crawler iFood...
+2026-05-22 20:46:37 [ INFO] o.e.c.service.CsvReaderService - Total de URLs carregadas: 1000
+2026-05-22 20:46:37 [ INFO] o.e.c.service.OrchestratorService - === Iniciando coleta de 1000 URLs | 3 threads ===
+2026-05-22 20:46:38 [ INFO] o.e.c.service.OrchestratorService - [1/1000] OK | Tira Manchas em Pó Vanish Multi Power Oxi Action Refil Econômico Para Roupas Coloridas 1kg | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 20:46:38 [ INFO] o.e.c.service.OrchestratorService - [2/1000] OK | Desengordurante Spray Veja Cozinha Limão Oferta 500ml | Pão de Açúcar - Águas Claras | iFood | pao de acucar   aguas claras sul aguas claras | R$ n/d
+2026-05-22 20:46:38 [ INFO] o.e.c.service.OrchestratorService - [3/1000] OK | Carrefour Hiper - Giovani Gronchi | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 20:46:39 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/desativada-fenix---carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=8f02fa34-f635-4f30-b7f8-d5ba48eb28af
+2026-05-22 20:46:39 [ INFO] o.e.c.service.OrchestratorService - [4/1000] OK | Limpa Vidros Spray Vidrex Tradicional Veja Refil 500ml | Carrefour Hiper - Pamplona. | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 20:46:39 [ INFO] o.e.c.service.OrchestratorService - [5/1000] OK | Limpador Diluível Fresh Lemon Ajax 1l | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 20:46:39 [ WARN] o.e.c.service.OrchestratorService - [6/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 20:46:40 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=dff7c649-3ed8-41c4-b865-304e130a7bb5
+2026-05-22 20:46:40 [ WARN] o.e.c.service.OrchestratorService - [7/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 20:46:40 [ INFO] o.e.c.service.OrchestratorService - [8/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | FORTALEZA | R$ n/d
+2026-05-22 20:46:40 [ INFO] o.e.c.service.OrchestratorService - [9/1000] OK | Veja Limpeza Pesada 2x1 500ml Cloro Ativo | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 20:46:41 [ INFO] o.e.c.service.OrchestratorService - [10/1000] OK | Preservativo Lubrificado 3 Unidades - Jontex | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 20:46:41 [ INFO] o.e.c.service.OrchestratorService - [11/1000] OK | Raia - Vila Olimpia - B - 403 | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 20:46:41 [ INFO] o.e.c.service.OrchestratorService - [12/1000] OK | Drogaria São Paulo - Clodomiro Amazonas | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 20:46:41 [ INFO] o.e.c.service.OrchestratorService - [13/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 20:46:42 [ INFO] o.e.c.service.OrchestratorService - [14/1000] OK | Limpador Para Banheiro X14 Tira Limo Refil Veja 500ml | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 20:46:42 [ INFO] o.e.c.service.OrchestratorService - [15/1000] OK | Sustagen Senior Complemento Alimentar 50+ Sem Sabor Lata 740g | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 20:46:42 [ INFO] o.e.c.service.OrchestratorService - [16/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 20:46:42 [ INFO] o.e.c.service.OrchestratorService - [17/1000] OK | Drogaria São Paulo - Clodomiro Amazonas | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 20:46:42 [ INFO] o.e.c.service.OrchestratorService - [18/1000] OK | Preservativo Intimo Mais Fino 16 Unidades  Jontex Sensitive | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 20:46:42 [ INFO] o.e.c.service.OrchestratorService - [19/1000] OK | Preservativo Camisinha Jontex Sensitive Leve 8 Pague 7 | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 20:46:43 [ INFO] o.e.c.service.OrchestratorService - [20/1000] OK | Fórmula Infantil Ninho Fases 1+ Nestlé 1 a 3 Anos 800g | Pão de Açúcar - Campinas Souza | iFood | pao de acucar   campinas souza souzas | R$ n/d
+2026-05-22 20:46:44 [ INFO] o.e.c.service.OrchestratorService - [21/1000] OK | Bepantol Baby Creme 30g 15% Desconto | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 20:46:44 [ INFO] o.e.c.service.OrchestratorService - [22/1000] OK | Pão de Açúcar - Campinas Souza | CAMPINAS | iFood | CAMPINAS | R$ n/d
+2026-05-22 20:46:44 [ INFO] o.e.c.service.OrchestratorService - [23/1000] OK | Tira Manchas em Barra Vanish Roupas Brancas 75g | Carrefour Hiper - Porto Alegre | iFood | carrefour hiper   porto alegre partenon | R$ n/d
+2026-05-22 20:46:45 [ INFO] o.e.c.service.OrchestratorService - [24/1000] OK | Cera Fria Veet Pure & Fresh Pernas e Corpo 12un | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 20:46:45 [ INFO] o.e.c.service.OrchestratorService - [25/1000] OK | Limpador Perfumado Veja Águas do Maranhão 2L | Pão de Açúcar - Colinas | iFood | pao de acucar   colinas jardim das colinas | R$ n/d
+2026-05-22 20:46:45 [ INFO] o.e.c.service.OrchestratorService - [26/1000] OK | Formula Infantil Nan a.R. Espessar 800g | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 20:46:45 [ INFO] o.e.c.service.OrchestratorService - [27/1000] OK | Suplemento Alimentar Nutren Senior Chocolate 370g | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 20:46:46 [ INFO] o.e.c.service.OrchestratorService - [28/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | FORTALEZA | R$ n/d
+2026-05-22 20:46:46 [ INFO] o.e.c.service.OrchestratorService - [29/1000] OK | Pedra Sanitária Harpic Lavanda Super Economia 25g | Pão de Açúcar - Campinas Souza | iFood | pao de acucar   campinas souza souzas | R$ n/d
+2026-05-22 20:46:46 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=6102fd84-9f7f-40cd-b1cc-581201bb29b1
+2026-05-22 21:00:41 [ INFO] o.e.c.CrawlerColetaApplication - Starting CrawlerColetaApplication using Java 17.0.3 with PID 8120 (C:\Users\Usuario\IdeaProjects\Crawler_Coleta\target\classes started by Usuario in C:\Users\Usuario\IdeaProjects\Crawler_Coleta)
+2026-05-22 21:00:41 [ INFO] o.e.c.CrawlerColetaApplication - No active profile set, falling back to 1 default profile: "default"
+2026-05-22 21:00:44 [ INFO] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-05-22 21:00:44 [ INFO] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-05-22 21:00:44 [ INFO] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-05-22 21:00:44 [ INFO] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.31]
+2026-05-22 21:00:44 [ INFO] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-05-22 21:00:44 [ INFO] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2902 ms
+2026-05-22 21:00:45 [ INFO] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-05-22 21:00:45 [ INFO] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-05-22 21:00:45 [ INFO] o.e.c.CrawlerColetaApplication - Started CrawlerColetaApplication in 6.27 seconds (process running for 9.757)
+2026-05-22 21:00:45 [ INFO] o.e.c.CrawlerColetaApplication - Iniciando Crawler iFood...
+2026-05-22 21:00:45 [ INFO] o.e.c.service.CsvReaderService - Total de URLs carregadas: 1000
+2026-05-22 21:00:45 [ INFO] o.e.c.service.OrchestratorService - === Iniciando coleta de 1000 URLs | 3 threads ===
+2026-05-22 21:00:47 [ INFO] o.e.c.service.OrchestratorService - [1/1000] OK | Tira Manchas em Pó Vanish Multi Power Oxi Action Refil Econômico Para Roupas Coloridas 1kg | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 21:00:47 [ INFO] o.e.c.service.OrchestratorService - [2/1000] OK | Desengordurante Spray Veja Cozinha Limão Oferta 500ml | Pão de Açúcar - Águas Claras | iFood | pao de acucar   aguas claras sul aguas claras | R$ n/d
+2026-05-22 21:00:47 [ INFO] o.e.c.service.OrchestratorService - [3/1000] OK | Carrefour Hiper - Giovani Gronchi | SAO PAULO | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 21:00:47 [ INFO] o.e.c.service.OrchestratorService - [4/1000] OK | Limpa Vidros Spray Vidrex Tradicional Veja Refil 500ml | Carrefour Hiper - Pamplona. | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 21:00:47 [ INFO] o.e.c.service.OrchestratorService - [5/1000] OK | Limpador Diluível Fresh Lemon Ajax 1l | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 21:00:47 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/desativada-fenix---carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=8f02fa34-f635-4f30-b7f8-d5ba48eb28af
+2026-05-22 21:00:47 [ WARN] o.e.c.service.OrchestratorService - [6/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 21:00:47 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=dff7c649-3ed8-41c4-b865-304e130a7bb5
+2026-05-22 21:00:47 [ WARN] o.e.c.service.OrchestratorService - [7/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 21:00:47 [ INFO] o.e.c.service.OrchestratorService - [8/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:00:47 [ INFO] o.e.c.service.OrchestratorService - [9/1000] OK | Veja Limpeza Pesada 2x1 500ml Cloro Ativo | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 21:00:47 [ INFO] o.e.c.service.OrchestratorService - [10/1000] OK | Preservativo Lubrificado 3 Unidades - Jontex | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 21:00:48 [ INFO] o.e.c.service.OrchestratorService - [11/1000] OK | Raia - Vila Olimpia - B - 403 | SAO PAULO | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 21:00:48 [ INFO] o.e.c.service.OrchestratorService - [12/1000] OK | Drogaria São Paulo - Clodomiro Amazonas | SAO PAULO | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 21:00:48 [ INFO] o.e.c.service.OrchestratorService - [13/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 21:00:48 [ INFO] o.e.c.service.OrchestratorService - [14/1000] OK | Limpador Para Banheiro X14 Tira Limo Refil Veja 500ml | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 21:00:48 [ INFO] o.e.c.service.OrchestratorService - [15/1000] OK | Sustagen Senior Complemento Alimentar 50+ Sem Sabor Lata 740g | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 21:00:48 [ INFO] o.e.c.service.OrchestratorService - [16/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 21:00:48 [ INFO] o.e.c.service.OrchestratorService - [17/1000] OK | Drogaria São Paulo - Clodomiro Amazonas | SAO PAULO | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 21:00:48 [ INFO] o.e.c.service.OrchestratorService - [18/1000] OK | Preservativo Intimo Mais Fino 16 Unidades  Jontex Sensitive | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:00:48 [ INFO] o.e.c.service.OrchestratorService - [19/1000] OK | Preservativo Camisinha Jontex Sensitive Leve 8 Pague 7 | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 21:00:48 [ INFO] o.e.c.service.OrchestratorService - [20/1000] OK | Fórmula Infantil Ninho Fases 1+ Nestlé 1 a 3 Anos 800g | Pão de Açúcar - Campinas Souza | iFood | pao de acucar   campinas souza souzas | R$ n/d
+2026-05-22 21:00:48 [ INFO] o.e.c.service.OrchestratorService - [21/1000] OK | Bepantol Baby Creme 30g 15% Desconto | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 21:00:48 [ INFO] o.e.c.service.OrchestratorService - [22/1000] OK | Pão de Açúcar - Campinas Souza | CAMPINAS | iFood | pao de acucar   campinas souza souzas | R$ n/d
+2026-05-22 21:00:48 [ INFO] o.e.c.service.OrchestratorService - [23/1000] OK | Tira Manchas em Barra Vanish Roupas Brancas 75g | Carrefour Hiper - Porto Alegre | iFood | carrefour hiper   porto alegre partenon | R$ n/d
+2026-05-22 21:00:49 [ INFO] o.e.c.service.OrchestratorService - [24/1000] OK | Cera Fria Veet Pure & Fresh Pernas e Corpo 12un | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 21:00:49 [ INFO] o.e.c.service.OrchestratorService - [25/1000] OK | Limpador Perfumado Veja Águas do Maranhão 2L | Pão de Açúcar - Colinas | iFood | pao de acucar   colinas jardim das colinas | R$ n/d
+2026-05-22 21:00:49 [ INFO] o.e.c.service.OrchestratorService - [26/1000] OK | Formula Infantil Nan a.R. Espessar 800g | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 21:00:49 [ INFO] o.e.c.service.OrchestratorService - [27/1000] OK | Suplemento Alimentar Nutren Senior Chocolate 370g | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 21:00:49 [ INFO] o.e.c.service.OrchestratorService - [28/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:00:49 [ INFO] o.e.c.service.OrchestratorService - [29/1000] OK | Pedra Sanitária Harpic Lavanda Super Economia 25g | Pão de Açúcar - Campinas Souza | iFood | pao de acucar   campinas souza souzas | R$ n/d
+2026-05-22 21:00:49 [ INFO] o.e.c.service.OrchestratorService - [30/1000] OK | Simeticona 125mg com 10 Cápsulas Gelatinosas Genérico Medley | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 21:00:49 [ INFO] o.e.c.service.OrchestratorService - [31/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:00:49 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=6102fd84-9f7f-40cd-b1cc-581201bb29b1
+2026-05-22 21:00:49 [ WARN] o.e.c.service.OrchestratorService - [32/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 21:00:49 [ INFO] o.e.c.service.OrchestratorService - [33/1000] OK | Pão de Açúcar - Águas Claras | BRASILIA | iFood | pao de acucar   aguas claras sul aguas claras | R$ n/d
+2026-05-22 21:00:50 [ INFO] o.e.c.service.OrchestratorService - [34/1000] OK | Preservativo Lubrificado 8 Unidades - Jontex | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 21:00:51 [ INFO] o.e.c.service.OrchestratorService - [35/1000] OK | Raia - Vila Olimpia - B - 403 | SAO PAULO | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 21:00:51 [ INFO] o.e.c.service.OrchestratorService - [36/1000] OK | Drogaria São Paulo - Clodomiro Amazonas | SAO PAULO | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 21:00:51 [ INFO] o.e.c.service.OrchestratorService - [37/1000] OK | Carrefour Hiper - Asa Norte | BRASILIA | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 21:00:51 [ INFO] o.e.c.service.OrchestratorService - [38/1000] OK | Limpador Perfumado Veja Gotas de Perfume Alecrim 100ml | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 21:00:51 [ INFO] o.e.c.service.OrchestratorService - [39/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:00:52 [ INFO] o.e.c.service.OrchestratorService - [40/1000] OK | Preservativo Camisinha Olla Lubrificado Leve 8 Pague 6un | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 21:00:52 [ INFO] o.e.c.service.OrchestratorService - [41/1000] OK | Benegrip multi dia com 12 comprimidos | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:00:52 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/desativada-fenix---carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=065b4d0e-d9c3-4ac8-911d-10a8e8427d03
+2026-05-22 21:00:52 [ WARN] o.e.c.service.OrchestratorService - [42/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 21:00:53 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/desativada-fenix---carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=e7127cbf-c743-4f26-bbe3-74d681f95e0b
+2026-05-22 21:00:53 [ WARN] o.e.c.service.OrchestratorService - [43/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 21:02:54 [ INFO] o.e.c.CrawlerColetaApplication - Starting CrawlerColetaApplication using Java 17.0.3 with PID 22660 (C:\Users\Usuario\IdeaProjects\Crawler_Coleta\target\classes started by Usuario in C:\Users\Usuario\IdeaProjects\Crawler_Coleta)
+2026-05-22 21:02:54 [ INFO] o.e.c.CrawlerColetaApplication - No active profile set, falling back to 1 default profile: "default"
+2026-05-22 21:02:57 [ INFO] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-05-22 21:02:57 [ INFO] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-05-22 21:02:57 [ INFO] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-05-22 21:02:57 [ INFO] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.31]
+2026-05-22 21:02:57 [ INFO] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-05-22 21:02:57 [ INFO] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2851 ms
+2026-05-22 21:02:58 [ INFO] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-05-22 21:02:58 [ INFO] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-05-22 21:02:58 [ INFO] o.e.c.CrawlerColetaApplication - Started CrawlerColetaApplication in 5.741 seconds (process running for 7.835)
+2026-05-22 21:02:58 [ INFO] o.e.c.CrawlerColetaApplication - Iniciando Crawler iFood...
+2026-05-22 21:02:59 [ INFO] o.e.c.service.CsvReaderService - Total de URLs carregadas: 1000
+2026-05-22 21:02:59 [ INFO] o.e.c.service.OrchestratorService - === Iniciando coleta de 1000 URLs | 3 threads ===
+2026-05-22 21:03:00 [ INFO] o.e.c.service.OrchestratorService - [1/1000] OK | Tira Manchas em Pó Vanish Multi Power Oxi Action Refil Econômico Para Roupas Coloridas 1kg | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 21:03:00 [ INFO] o.e.c.service.OrchestratorService - [2/1000] OK | Desengordurante Spray Veja Cozinha Limão Oferta 500ml | Pão de Açúcar - Águas Claras | iFood | pao de acucar   aguas claras sul aguas claras | R$ n/d
+2026-05-22 21:03:00 [ INFO] o.e.c.service.OrchestratorService - [3/1000] OK | Carrefour Hiper - Giovani Gronchi | SAO PAULO | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 21:03:00 [ INFO] o.e.c.service.OrchestratorService - [4/1000] OK | Limpa Vidros Spray Vidrex Tradicional Veja Refil 500ml | Carrefour Hiper - Pamplona. | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 21:03:00 [ INFO] o.e.c.service.OrchestratorService - [5/1000] OK | Limpador Diluível Fresh Lemon Ajax 1l | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 21:03:01 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/desativada-fenix---carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=8f02fa34-f635-4f30-b7f8-d5ba48eb28af
+2026-05-22 21:03:01 [ WARN] o.e.c.service.OrchestratorService - [6/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 21:03:01 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=dff7c649-3ed8-41c4-b865-304e130a7bb5
+2026-05-22 21:03:01 [ WARN] o.e.c.service.OrchestratorService - [7/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 21:03:01 [ INFO] o.e.c.service.OrchestratorService - [8/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:03:01 [ INFO] o.e.c.service.OrchestratorService - [9/1000] OK | Veja Limpeza Pesada 2x1 500ml Cloro Ativo | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 21:03:01 [ INFO] o.e.c.service.OrchestratorService - [10/1000] OK | Preservativo Lubrificado 3 Unidades - Jontex | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 21:03:01 [ INFO] o.e.c.service.OrchestratorService - [11/1000] OK | Raia - Vila Olimpia - B - 403 | SAO PAULO | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 21:03:01 [ INFO] o.e.c.service.OrchestratorService - [12/1000] OK | Drogaria São Paulo - Clodomiro Amazonas | SAO PAULO | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 21:03:01 [ INFO] o.e.c.service.OrchestratorService - [13/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 21:03:01 [ INFO] o.e.c.service.OrchestratorService - [14/1000] OK | Limpador Para Banheiro X14 Tira Limo Refil Veja 500ml | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 21:03:01 [ INFO] o.e.c.service.OrchestratorService - [15/1000] OK | Sustagen Senior Complemento Alimentar 50+ Sem Sabor Lata 740g | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 21:03:01 [ INFO] o.e.c.service.OrchestratorService - [16/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 21:03:01 [ INFO] o.e.c.service.OrchestratorService - [17/1000] OK | Drogaria São Paulo - Clodomiro Amazonas | SAO PAULO | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 21:03:01 [ INFO] o.e.c.service.OrchestratorService - [18/1000] OK | Preservativo Intimo Mais Fino 16 Unidades  Jontex Sensitive | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:03:01 [ INFO] o.e.c.service.OrchestratorService - [19/1000] OK | Preservativo Camisinha Jontex Sensitive Leve 8 Pague 7 | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 21:03:01 [ INFO] o.e.c.service.OrchestratorService - [20/1000] OK | Fórmula Infantil Ninho Fases 1+ Nestlé 1 a 3 Anos 800g | Pão de Açúcar - Campinas Souza | iFood | pao de acucar   campinas souza souzas | R$ n/d
+2026-05-22 21:03:02 [ INFO] o.e.c.service.OrchestratorService - [21/1000] OK | Bepantol Baby Creme 30g 15% Desconto | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 21:03:02 [ INFO] o.e.c.service.OrchestratorService - [22/1000] OK | Pão de Açúcar - Campinas Souza | CAMPINAS | iFood | pao de acucar   campinas souza souzas | R$ n/d
+2026-05-22 21:03:02 [ INFO] o.e.c.service.OrchestratorService - [23/1000] OK | Tira Manchas em Barra Vanish Roupas Brancas 75g | Carrefour Hiper - Porto Alegre | iFood | carrefour hiper   porto alegre partenon | R$ n/d
+2026-05-22 21:03:02 [ INFO] o.e.c.service.OrchestratorService - [24/1000] OK | Cera Fria Veet Pure & Fresh Pernas e Corpo 12un | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 21:03:02 [ INFO] o.e.c.service.OrchestratorService - [25/1000] OK | Limpador Perfumado Veja Águas do Maranhão 2L | Pão de Açúcar - Colinas | iFood | pao de acucar   colinas jardim das colinas | R$ n/d
+2026-05-22 21:03:02 [ INFO] o.e.c.service.OrchestratorService - [26/1000] OK | Formula Infantil Nan a.R. Espessar 800g | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 21:03:02 [ INFO] o.e.c.service.OrchestratorService - [27/1000] OK | Suplemento Alimentar Nutren Senior Chocolate 370g | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 21:03:02 [ INFO] o.e.c.service.OrchestratorService - [28/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:03:02 [ INFO] o.e.c.service.OrchestratorService - [29/1000] OK | Pedra Sanitária Harpic Lavanda Super Economia 25g | Pão de Açúcar - Campinas Souza | iFood | pao de acucar   campinas souza souzas | R$ n/d
+2026-05-22 21:03:03 [ INFO] o.e.c.service.OrchestratorService - [30/1000] OK | Simeticona 125mg com 10 Cápsulas Gelatinosas Genérico Medley | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 21:03:03 [ INFO] o.e.c.service.OrchestratorService - [31/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:03:03 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=6102fd84-9f7f-40cd-b1cc-581201bb29b1
+2026-05-22 21:03:03 [ WARN] o.e.c.service.OrchestratorService - [32/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 21:03:03 [ INFO] o.e.c.service.OrchestratorService - [33/1000] OK | Pão de Açúcar - Águas Claras | BRASILIA | iFood | pao de acucar   aguas claras sul aguas claras | R$ n/d
+2026-05-22 21:03:03 [ INFO] o.e.c.service.OrchestratorService - [34/1000] OK | Preservativo Lubrificado 8 Unidades - Jontex | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 21:03:03 [ INFO] o.e.c.service.OrchestratorService - [35/1000] OK | Raia - Vila Olimpia - B - 403 | SAO PAULO | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 21:03:03 [ INFO] o.e.c.service.OrchestratorService - [36/1000] OK | Drogaria São Paulo - Clodomiro Amazonas | SAO PAULO | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 21:03:03 [ INFO] o.e.c.service.OrchestratorService - [37/1000] OK | Carrefour Hiper - Asa Norte | BRASILIA | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 21:03:03 [ INFO] o.e.c.service.OrchestratorService - [38/1000] OK | Limpador Perfumado Veja Gotas de Perfume Alecrim 100ml | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 21:03:03 [ INFO] o.e.c.service.OrchestratorService - [39/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:03:03 [ INFO] o.e.c.service.OrchestratorService - [40/1000] OK | Preservativo Camisinha Olla Lubrificado Leve 8 Pague 6un | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 21:03:03 [ INFO] o.e.c.service.OrchestratorService - [41/1000] OK | Benegrip multi dia com 12 comprimidos | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:03:04 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/desativada-fenix---carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=065b4d0e-d9c3-4ac8-911d-10a8e8427d03
+2026-05-22 21:03:04 [ WARN] o.e.c.service.OrchestratorService - [42/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 21:03:04 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/desativada-fenix---carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=e7127cbf-c743-4f26-bbe3-74d681f95e0b
+2026-05-22 21:03:04 [ WARN] o.e.c.service.OrchestratorService - [43/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 21:03:04 [ INFO] o.e.c.service.OrchestratorService - [44/1000] OK | Suplemento Alimentar Nutren Kids Baunilha 350g | Carrefour Hiper - Porto Alegre | iFood | carrefour hiper   porto alegre partenon | R$ n/d
+2026-05-22 21:03:04 [ INFO] o.e.c.service.OrchestratorService - [45/1000] OK | Bloco Higiênico Harpic Lavanda 26g Oferta 2un | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 21:03:04 [ INFO] o.e.c.service.OrchestratorService - [46/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 21:03:05 [ INFO] o.e.c.service.OrchestratorService - [47/1000] OK | Raia - Vila Olimpia - B - 403 | SAO PAULO | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 21:03:05 [ INFO] o.e.c.service.OrchestratorService - [48/1000] OK | Desinfetante Power Action Lavanda Veja 500ml | Pão de Açúcar - Campinas Souza | iFood | pao de acucar   campinas souza souzas | R$ n/d
+2026-05-22 21:03:05 [ INFO] o.e.c.service.OrchestratorService - [49/1000] OK | Carrefour Hiper - Giovani Gronchi | SAO PAULO | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 21:03:05 [ INFO] o.e.c.service.OrchestratorService - [50/1000] OK | Limpador Multiuso Veja Gold Original 750ml Embalagem Econômica | Pão de Açúcar - Colinas | iFood | pao de acucar   colinas jardim das colinas | R$ n/d
+2026-05-22 21:03:06 [ INFO] o.e.c.service.OrchestratorService - [51/1000] OK | Limpador Perfumado Águas Maranhenses Veja 1l | Pão de Açúcar - Águas Claras | iFood | pao de acucar   aguas claras sul aguas claras | R$ n/d
+2026-05-22 21:03:06 [ INFO] o.e.c.service.OrchestratorService - [52/1000] OK | Complemento alimentar sustagen adultos+ sabor morango lata 400g | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:03:06 [ INFO] o.e.c.service.OrchestratorService - [53/1000] OK | Limpa Vidros Spray Vidrex Cristal Veja 500ml | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 21:03:06 [ INFO] o.e.c.service.OrchestratorService - [54/1000] OK | Limpa Vidros Spray Vidrex Tradicional Veja 500ml | Carrefour Hiper - Porto Alegre | iFood | carrefour hiper   porto alegre partenon | R$ n/d
+2026-05-22 21:03:06 [ INFO] o.e.c.service.OrchestratorService - [55/1000] OK | Pomada Baby 120g | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 21:03:07 [ INFO] o.e.c.service.OrchestratorService - [56/1000] OK | Sustagen chocolate 400g | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:03:07 [ INFO] o.e.c.service.OrchestratorService - [57/1000] OK | Tira Manchas Em Pó Crystal White Oxi Action Para Roupas Brancas Vanish 240g Refil Econômico | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 21:03:07 [ INFO] o.e.c.service.OrchestratorService - [58/1000] OK | Limpador Desengordurante Limão Veja 500ml | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 21:03:07 [ INFO] o.e.c.service.OrchestratorService - [59/1000] OK | Advil Ibuprofeno 400mg 16 Cápsulas | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:03:07 [ INFO] o.e.c.service.OrchestratorService - [60/1000] OK | Drogaria São Paulo - Clodomiro Amazonas | SAO PAULO | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 21:03:08 [ INFO] o.e.c.service.OrchestratorService - [61/1000] OK | Preservativo Largo e Extra Fino 6 Un - Jontex Xl Sensitive | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 21:03:08 [ INFO] o.e.c.service.OrchestratorService - [62/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 21:03:09 [ INFO] o.e.c.service.OrchestratorService - [63/1000] OK | Raia - Vila Olimpia - B - 403 | SAO PAULO | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 21:03:09 [ INFO] o.e.c.service.OrchestratorService - [64/1000] OK | Complemento Alimentar Sabor Chocolate Sustagen Kids 190g | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 21:03:09 [ INFO] o.e.c.service.OrchestratorService - [65/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:03:09 [ INFO] o.e.c.service.OrchestratorService - [66/1000] OK | Preservativo com Sensação de Não Usar Nada - 8 Uni Prudence | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 21:03:10 [ INFO] o.e.c.service.OrchestratorService - [67/1000] OK | Luftagastro Sachê Líquido 12un 10ml Cada | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 21:03:10 [ INFO] o.e.c.service.OrchestratorService - [68/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:03:10 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/desativada-fenix---carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=803279c4-0808-47d9-8338-f3aee99b2252
+2026-05-22 21:03:10 [ WARN] o.e.c.service.OrchestratorService - [69/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 21:03:10 [ INFO] o.e.c.service.OrchestratorService - [70/1000] OK | Suplemento Alimentar Nutren Senior Chocolate 370g | Carrefour Hiper - Pamplona. | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 21:03:11 [ INFO] o.e.c.service.OrchestratorService - [71/1000] OK | Novalgina dipirona sódica 1g com 10 comprimidos | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 21:03:11 [ INFO] o.e.c.service.OrchestratorService - [72/1000] OK | Limpador Diluível Ajax Fresh Lemon 1000ml | Pão de Açúcar - Colinas | iFood | pao de acucar   colinas jardim das colinas | R$ n/d
+2026-05-22 21:03:11 [ INFO] o.e.c.service.OrchestratorService - [73/1000] OK | Drogaria São Paulo - Clodomiro Amazonas | SAO PAULO | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 21:03:12 [ INFO] o.e.c.service.OrchestratorService - [74/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:03:12 [ INFO] o.e.c.service.OrchestratorService - [75/1000] OK | Limpador Cozinha Removedor de Gorduras Cif 500ml | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 21:03:13 [ INFO] o.e.c.service.OrchestratorService - [76/1000] OK | Raia - Vila Olimpia - B - 403 | SAO PAULO | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 21:03:13 [ INFO] o.e.c.service.OrchestratorService - [77/1000] OK | Limpador Veja Limpeza Pesada Cloro Ativo 1l Oferta | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 21:03:13 [ INFO] o.e.c.service.OrchestratorService - [78/1000] OK | Detergente Sanitário Bloco Para Caixa Acoplada Marine Pato 40g | Pão de Açúcar - Águas Claras | iFood | pao de acucar   aguas claras sul aguas claras | R$ n/d
+2026-05-22 21:03:13 [ INFO] o.e.c.service.OrchestratorService - [79/1000] OK | Limpador Veja Antibac Oxi Ativo 500ml Spray Oferta | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 21:03:13 [ INFO] o.e.c.service.OrchestratorService - [80/1000] OK | Carrefour Hiper - Asa Norte | BRASILIA | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 21:03:13 [ INFO] o.e.c.service.OrchestratorService - [81/1000] OK | Limpador Tradicional Fresh Ajax 500ml | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 21:03:14 [ INFO] o.e.c.service.OrchestratorService - [82/1000] OK | Complemento Alimentar Sustagen Kids Chocolate Lata 350g | Pão de Açúcar - Águas Claras | iFood | pao de acucar   aguas claras sul aguas claras | R$ n/d
+2026-05-22 21:03:14 [ INFO] o.e.c.service.OrchestratorService - [83/1000] OK | Complemento Alimentar Sustagen Kids Sabor Baunilha 350g | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 21:03:14 [ INFO] o.e.c.service.OrchestratorService - [84/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 21:03:15 [ INFO] o.e.c.service.OrchestratorService - [85/1000] OK | Limpador Limpeza Pesada Bicarbonato Com Álcool Limão Veja Power Fusion Frasco 950ml | Pão de Açúcar - Campinas Souza | iFood | pao de acucar   campinas souza souzas | R$ n/d
+2026-05-22 21:03:15 [ INFO] o.e.c.service.OrchestratorService - [86/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:03:15 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/desativada-fenix---carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=c875b928-b9ae-4e0e-86a7-be4af0a0b046
+2026-05-22 21:03:15 [ INFO] o.e.c.service.OrchestratorService - [87/1000] OK | Desinfetante Sanitário em Gel Harpic Marine 750ml | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 21:03:15 [ WARN] o.e.c.service.OrchestratorService - [88/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 21:03:16 [ INFO] o.e.c.service.OrchestratorService - [89/1000] OK | Drogaria São Paulo - Clodomiro Amazonas | SAO PAULO | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 21:03:16 [ INFO] o.e.c.service.OrchestratorService - [90/1000] OK | Limpador Banheiro Sem Cloro Cif Gatilho 500ml | Carrefour Hiper - Pamplona. | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 21:03:16 [ INFO] o.e.c.service.OrchestratorService - [91/1000] OK | Limpador Perfumado Concentrado Água Marinha Veja Gotas de Perfume Frasco 100ml | Pão de Açúcar - Colinas | iFood | pao de acucar   colinas jardim das colinas | R$ n/d
+2026-05-22 21:03:16 [ INFO] o.e.c.service.OrchestratorService - [92/1000] OK | Carrefour Hiper - Giovani Gronchi | SAO PAULO | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 21:03:17 [ INFO] o.e.c.service.OrchestratorService - [93/1000] OK | Super Desengordurante Veja Power Gel Laranja 500ml | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 21:03:17 [ INFO] o.e.c.service.OrchestratorService - [94/1000] OK | Detergente Para Lava Louças em Tabletes Finish Quantum All In 1 com 26 Unidades | Carrefour Hiper - Porto Alegre | iFood | carrefour hiper   porto alegre partenon | R$ n/d
+2026-05-22 21:03:17 [ INFO] o.e.c.service.OrchestratorService - [95/1000] OK | Pedra Sanitária Harpic Aroma Plus Cloro 1un | Carrefour Hiper - Porto Alegre | iFood | carrefour hiper   porto alegre partenon | R$ n/d
+2026-05-22 21:03:17 [ INFO] o.e.c.service.OrchestratorService - [96/1000] OK | Presevativo Prudence Efeito Retardante Leve 8 Pague 6 | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:03:17 [ INFO] o.e.c.service.OrchestratorService - [97/1000] OK | Limpa Vidro Veja Vidrex Tradicional 500ml | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 21:03:17 [ INFO] o.e.c.service.OrchestratorService - [98/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:03:18 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/desativada-fenix---carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=1b8158af-6ebd-4da0-a1eb-b273c621c007
+2026-05-22 21:03:18 [ INFO] o.e.c.service.OrchestratorService - [99/1000] OK | Suplemento Alimentar Kids Chocolate Nutren 350g | Pão de Açúcar - Colinas | iFood | pao de acucar   colinas jardim das colinas | R$ n/d
+2026-05-22 21:03:18 [ INFO] o.e.c.service.OrchestratorService - [100/1000] OK | Kit Desodorizador Sanitário Caixa Acoplada Marine Pato 40g 2un | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 21:03:18 [ INFO] o.e.c.service.CsvWriterService - CSV salvo em: output/products_output.csv (100 registros)
+2026-05-22 21:03:18 [ INFO] o.e.c.service.OrchestratorService - [checkpoint] 100 registros salvos
+2026-05-22 21:03:18 [ WARN] o.e.c.service.OrchestratorService - [101/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 21:03:19 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/desativada-fenix---carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=e33c0a37-0628-4666-9b79-659b2e78113a
+2026-05-22 21:03:19 [ INFO] o.e.c.service.OrchestratorService - [102/1000] OK | Preservativo Masculino Olla Máxima Sensação 2 Unidades | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:03:19 [ INFO] o.e.c.service.OrchestratorService - [103/1000] OK | Carrefour Hiper - Asa Norte | BRASILIA | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 21:03:19 [ WARN] o.e.c.service.OrchestratorService - [104/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 21:03:20 [ INFO] o.e.c.service.OrchestratorService - [105/1000] OK | Detergente Para Lava Louças em Tabletes Finish Com 30un | Carrefour Hiper - Pamplona. | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 21:03:20 [ INFO] o.e.c.service.OrchestratorService - [106/1000] OK | Pedra Perfumada Harpic Flores da Primavera 1un | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 21:03:20 [ INFO] o.e.c.service.OrchestratorService - [107/1000] OK | Lysoform Aerosol Original 360ml | Carrefour Hiper - Pamplona. | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 21:03:20 [ INFO] o.e.c.service.OrchestratorService - [108/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:03:21 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=d9d879a6-6500-4a8c-9054-2bdf2fcf6276
+2026-05-22 21:03:21 [ WARN] o.e.c.service.OrchestratorService - [109/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 21:03:21 [ INFO] o.e.c.service.OrchestratorService - [110/1000] OK | Pedra Perfumada Harpic Lavanda 2un | Carrefour Hiper - Porto Alegre | iFood | carrefour hiper   porto alegre partenon | R$ n/d
+2026-05-22 21:03:21 [ INFO] o.e.c.service.OrchestratorService - [111/1000] OK | Limpador Veja Desengordura Rápido Limão 500ml Oferta | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 21:03:22 [ INFO] o.e.c.service.OrchestratorService - [112/1000] OK | Suplemento adulto ensure em pó sabor chocolate 400g | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:03:22 [ INFO] o.e.c.service.OrchestratorService - [113/1000] OK | Drogaria São Paulo - Clodomiro Amazonas | SAO PAULO | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 21:03:22 [ INFO] o.e.c.service.OrchestratorService - [114/1000] OK | Jontex Neutro Lubrificante Íntimo Jontex Neutro - Sem Sabor - 50g | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:03:22 [ INFO] o.e.c.service.OrchestratorService - [115/1000] OK | Preservativo com Sensação de Não Usar Nada - 8 Uni Prudence | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:03:22 [ INFO] o.e.c.service.OrchestratorService - [116/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:03:22 [ INFO] o.e.c.service.OrchestratorService - [117/1000] OK | Carrefour Hiper - Giovani Gronchi | SAO PAULO | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 21:03:23 [ INFO] o.e.c.service.OrchestratorService - [118/1000] OK | Vanish Liquido Gel Mult-Uso Pink Sache 200ml | Pão de Açúcar - Águas Claras | iFood | pao de acucar   aguas claras sul aguas claras | R$ n/d
+2026-05-22 21:03:23 [ INFO] o.e.c.service.OrchestratorService - [119/1000] OK | Preservativo Sem Látex - Olla Prazer da Pele | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:03:23 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/desativada-fenix---carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=f0513ee2-64ab-4439-85d0-e4feaff06f30
+2026-05-22 21:03:23 [ WARN] o.e.c.service.OrchestratorService - [120/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 21:03:23 [ INFO] o.e.c.service.OrchestratorService - [121/1000] OK | Lysoform Aerosol Original 360ml | Pão de Açúcar - Águas Claras | iFood | pao de acucar   aguas claras sul aguas claras | R$ n/d
+2026-05-22 21:03:24 [ INFO] o.e.c.service.OrchestratorService - [122/1000] OK | Pão de Açúcar - Águas Claras | BRASILIA | iFood | pao de acucar   aguas claras sul aguas claras | R$ n/d
+2026-05-22 21:03:24 [ INFO] o.e.c.service.OrchestratorService - [123/1000] OK | Carrefour Hiper - Asa Norte | BRASILIA | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 21:03:24 [ INFO] o.e.c.service.OrchestratorService - [124/1000] OK | Limpador Desengordurante Limão Veja 500ml | Pão de Açúcar - Campinas Souza | iFood | pao de acucar   campinas souza souzas | R$ n/d
+2026-05-22 21:03:24 [ INFO] o.e.c.service.OrchestratorService - [125/1000] OK | Carrefour Hiper - Giovani Gronchi | SAO PAULO | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 21:03:24 [ INFO] o.e.c.service.OrchestratorService - [126/1000] OK | Suplemento Alimentar Nutren Senior Café com Leite 370g | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 21:03:25 [ INFO] o.e.c.service.OrchestratorService - [127/1000] OK | Creme Depilatório Corporal Argan Oil Depiroll Embalagem 100g | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 21:03:25 [ INFO] o.e.c.service.OrchestratorService - [128/1000] OK | Carrefour Hiper - Giovani Gronchi | SAO PAULO | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 21:03:25 [ INFO] o.e.c.service.OrchestratorService - [129/1000] OK | Suplemento Adulto Ensure em Pó Sabor Chocolate 400g | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:03:26 [ INFO] o.e.c.service.OrchestratorService - [130/1000] OK | Tira Manchas Em Pó Oxi Action Para Roupas Coloridas Refil Econômico Vanish 400g | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 21:03:26 [ INFO] o.e.c.service.OrchestratorService - [131/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 21:03:26 [ INFO] o.e.c.service.OrchestratorService - [132/1000] OK | Pão de Açúcar - Águas Claras | BRASILIA | iFood | pao de acucar   aguas claras sul aguas claras | R$ n/d
+2026-05-22 21:03:27 [ INFO] o.e.c.service.OrchestratorService - [133/1000] OK | Pão de Açúcar - Colinas | SAO JOSE DOS CAMPOS | iFood | pao de acucar   colinas jardim das colinas | R$ n/d
+2026-05-22 21:03:27 [ INFO] o.e.c.service.OrchestratorService - [134/1000] OK | Limpador Veja Limpeza Pesada Original 2l | Pão de Açúcar - Colinas | iFood | pao de acucar   colinas jardim das colinas | R$ n/d
+2026-05-22 21:03:27 [ INFO] o.e.c.service.OrchestratorService - [135/1000] OK | Carrefour Hiper - Asa Norte | BRASILIA | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 21:03:28 [ INFO] o.e.c.service.OrchestratorService - [136/1000] OK | Pastilhas Para Garganta Strepsils Sabor Laranja Sem Acucar Caixa com 8 Pastilhas | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 21:03:28 [ INFO] o.e.c.service.OrchestratorService - [137/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 21:03:28 [ INFO] o.e.c.service.OrchestratorService - [138/1000] OK | Limpa Vidros Veja Vidrex Tradicional 500ml Spray | Pão de Açúcar - Campinas Souza | iFood | pao de acucar   campinas souza souzas | R$ n/d
+2026-05-22 21:03:28 [ INFO] o.e.c.service.OrchestratorService - [139/1000] OK | Tira Manchas em Pó Vanish Multi Power Oxi Action Refil Econômico Para Roupas Coloridas 1kg | Pão de Açúcar - Colinas | iFood | pao de acucar   colinas jardim das colinas | R$ n/d
+2026-05-22 21:03:29 [ INFO] o.e.c.service.OrchestratorService - [140/1000] OK | Limpador Limpeza Pesada Bicarbonato Com Álcool Limão Veja Power Fusion Frasco 950ml | Carrefour Hiper - Pamplona. | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 21:03:29 [ INFO] o.e.c.service.OrchestratorService - [141/1000] OK | Desodorizador Sanitário Bloco Para Caixa Acoplada Acqua Marine Harpic Leve 3 Pague 2 Unidades | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 21:03:29 [ INFO] o.e.c.service.OrchestratorService - [142/1000] OK | Analgésico nuromol 6 comprimidos - ibuprofeno e paracetamol | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:03:29 [ INFO] o.e.c.service.OrchestratorService - [143/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 21:03:29 [ INFO] o.e.c.service.OrchestratorService - [144/1000] OK | Preservativo Camisinha Olla Play 6un | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 21:03:30 [ INFO] o.e.c.service.OrchestratorService - [145/1000] OK | Suplemento Adulto Ensure em Pó Sabor Chocolate 400g | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 21:03:30 [ INFO] o.e.c.service.OrchestratorService - [146/1000] OK | Fórmula Infantil Para Lactentes 0 A 6 Meses Nan Supreme Pro Lata 800g | Pão de Açúcar - Águas Claras | iFood | pao de acucar   aguas claras sul aguas claras | R$ n/d
+2026-05-22 21:03:30 [ INFO] o.e.c.service.OrchestratorService - [147/1000] OK | Carrefour Hiper - Giovani Gronchi | SAO PAULO | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 21:03:30 [ INFO] o.e.c.service.OrchestratorService - [148/1000] OK | Veja Limpeza Pesada 2x1 500ml Cloro Ativo | Pão de Açúcar - Campinas Souza | iFood | pao de acucar   campinas souza souzas | R$ n/d
+2026-05-22 21:03:31 [ INFO] o.e.c.service.OrchestratorService - [149/1000] OK | Pão de Açúcar - Campinas Souza | CAMPINAS | iFood | pao de acucar   campinas souza souzas | R$ n/d
+2026-05-22 21:03:31 [ INFO] o.e.c.service.OrchestratorService - [150/1000] OK | Tira Manchas em Pó Vanish Multi Power Oxi Action 900g para Roupas Coloridas com 25% de Desconto | Pão de Açúcar - Águas Claras | iFood | pao de acucar   aguas claras sul aguas claras | R$ n/d
+2026-05-22 21:03:31 [ INFO] o.e.c.service.OrchestratorService - [151/1000] OK | Suplemento Alimentar Kids Chocolate Nutren 350g | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 21:03:32 [ INFO] o.e.c.service.OrchestratorService - [152/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 21:03:32 [ INFO] o.e.c.service.OrchestratorService - [153/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 21:03:32 [ INFO] o.e.c.service.OrchestratorService - [154/1000] OK | Sustagen Kids Morango Sustagen 380g | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:03:32 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=7caea9b6-fa2d-4222-badd-863aa357ceaa
+2026-05-22 21:03:32 [ INFO] o.e.c.service.OrchestratorService - [155/1000] OK | Drogaria São Paulo - Clodomiro Amazonas | SAO PAULO | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 21:03:33 [ INFO] o.e.c.service.OrchestratorService - [156/1000] OK | Tylenol 750mg  20 Comprimidos  Alívio Rápido da Dor E Febre | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:03:33 [ WARN] o.e.c.service.OrchestratorService - [157/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 21:03:34 [ INFO] o.e.c.service.OrchestratorService - [158/1000] OK | Limpador Multiuso Clássico Ypê 500ml | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 21:03:34 [ INFO] o.e.c.service.OrchestratorService - [159/1000] OK | Limpador Multiuso Perfumado Jojo Moderna E Poderosa Veja 500ml | Pão de Açúcar - Colinas | iFood | pao de acucar   colinas jardim das colinas | R$ n/d
+2026-05-22 21:03:34 [ INFO] o.e.c.service.OrchestratorService - [160/1000] OK | Desinfetante Sanitário em Gel Harpic Marine 750ml | Pão de Açúcar - Campinas Souza | iFood | pao de acucar   campinas souza souzas | R$ n/d
+2026-05-22 21:03:35 [ INFO] o.e.c.service.OrchestratorService - [161/1000] OK | Drogaria São Paulo - Clodomiro Amazonas | SAO PAULO | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 21:03:35 [ INFO] o.e.c.service.OrchestratorService - [162/1000] OK | Limpador Veja Desengordura Rápido Limão 500ml Spray Oferta | Pão de Açúcar - Campinas Souza | iFood | pao de acucar   campinas souza souzas | R$ n/d
+2026-05-22 21:03:35 [ INFO] o.e.c.service.OrchestratorService - [163/1000] OK | Pedra Perfumada Harpic Flores da Primavera 1un | Carrefour Hiper - Pamplona. | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 21:03:36 [ INFO] o.e.c.service.OrchestratorService - [164/1000] OK | Fórmula Infantil Ninho Fases 1+ Nestlé 1 a 3 Anos 800g | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:03:37 [ INFO] o.e.c.service.OrchestratorService - [165/1000] OK | Limpa Vidros Spray Vidrex Tradicional Veja 500ml | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 21:03:37 [ INFO] o.e.c.service.OrchestratorService - [166/1000] OK | Tira Manchas em Barra Vanish Roupas Brancas 75g | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 21:03:38 [ INFO] o.e.c.service.OrchestratorService - [167/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:03:38 [ INFO] o.e.c.service.OrchestratorService - [168/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 21:03:38 [ INFO] o.e.c.service.OrchestratorService - [169/1000] OK | Limpador Veja Multiuso Floral 500ml Oferta | Carrefour Hiper - Pamplona. | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 21:03:38 [ INFO] o.e.c.service.OrchestratorService - [170/1000] OK | Carrefour Hiper - Giovani Gronchi | SAO PAULO | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 21:03:38 [ INFO] o.e.c.service.OrchestratorService - [171/1000] OK | Drogaria São Paulo - Clodomiro Amazonas | SAO PAULO | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 21:03:38 [ INFO] o.e.c.service.OrchestratorService - [172/1000] OK | Carrefour Hiper - Giovani Gronchi | SAO PAULO | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 21:03:38 [ INFO] o.e.c.service.OrchestratorService - [173/1000] OK | Carrefour Hiper - Asa Norte | BRASILIA | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 21:03:39 [ INFO] o.e.c.service.OrchestratorService - [174/1000] OK | Preservativo jontex sensitive com 3 unidades | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:03:39 [ INFO] o.e.c.service.OrchestratorService - [175/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 21:03:39 [ INFO] o.e.c.service.OrchestratorService - [176/1000] OK | Raia - Vila Olimpia - B - 403 | SAO PAULO | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 21:03:39 [ INFO] o.e.c.service.OrchestratorService - [177/1000] OK | Limpa Vidros Spray Vidrex Cristal Veja 500ml | Pão de Açúcar - Águas Claras | iFood | pao de acucar   aguas claras sul aguas claras | R$ n/d
+2026-05-22 21:03:41 [ INFO] o.e.c.service.OrchestratorService - [178/1000] OK | Limpa Vidros Spray Veja Vidrex Cristal Refil 500ml | Pão de Açúcar - Águas Claras | iFood | pao de acucar   aguas claras sul aguas claras | R$ n/d
+2026-05-22 21:03:41 [ INFO] o.e.c.service.OrchestratorService - [179/1000] OK | Drogaria São Paulo - Clodomiro Amazonas | SAO PAULO | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 21:03:41 [ INFO] o.e.c.service.OrchestratorService - [180/1000] OK | Complemento Alimentar 50+ Sustagen Senior Baunilha 370g | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 21:03:41 [ INFO] o.e.c.service.OrchestratorService - [181/1000] OK | Limpador Cremoso Original Cif 250ml | Pão de Açúcar - Colinas | iFood | pao de acucar   colinas jardim das colinas | R$ n/d
+2026-05-22 21:03:41 [ INFO] o.e.c.service.OrchestratorService - [182/1000] OK | Tira Manchas Líquido Multiuso Para Roupas Coloridas Vanish Embalagem Econômica 1,2l | Pão de Açúcar - Colinas | iFood | pao de acucar   colinas jardim das colinas | R$ n/d
+2026-05-22 21:03:44 [ INFO] o.e.c.service.OrchestratorService - [183/1000] OK | Limpador Limpeza Pesada com Bicarbonato e Álcool Limão Veja Power Fusion Frasco 500ml | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 21:03:45 [ INFO] o.e.c.service.OrchestratorService - [184/1000] OK | Preservativo Anatômico Sem Uso de Látex Jontex Pele com Pele | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 21:03:45 [ INFO] o.e.c.service.OrchestratorService - [185/1000] OK | Preservativo com Efeito Retardante - Olla - 6 Unidades | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 21:03:45 [ INFO] o.e.c.service.OrchestratorService - [186/1000] OK | Pastilha Adesiva Sanitária Marine Harpic 3un | Carrefour Hiper - Pamplona. | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 21:03:45 [ INFO] o.e.c.service.OrchestratorService - [187/1000] OK | Tira Manchas Líquido Multiuso Para Roupas Coloridas Vanish Embalagem Econômica 1,2l | Carrefour Hiper - Porto Alegre | iFood | carrefour hiper   porto alegre partenon | R$ n/d
+2026-05-22 21:03:46 [ INFO] o.e.c.service.OrchestratorService - [188/1000] OK | Luftal Gotas Simeticona Antigases 75mg/Ml 30ml | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 21:03:46 [ INFO] o.e.c.service.OrchestratorService - [189/1000] OK | Carrefour Hiper - Giovani Gronchi | SAO PAULO | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 21:03:46 [ INFO] o.e.c.service.OrchestratorService - [190/1000] OK | Tira Limo Veja Banheiro X14 500ml | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 21:03:46 [ INFO] o.e.c.service.OrchestratorService - [191/1000] OK | Preservatico Prudence Ultra Sensível Leve 8 Pague 6 | Carrefour Hiper - Pamplona. | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 21:03:47 [ INFO] o.e.c.service.OrchestratorService - [192/1000] OK | Creme Tratamento de Assaduras Dermodex Nistatina + Oxido de Zinco 60g | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 21:03:47 [ INFO] o.e.c.service.OrchestratorService - [193/1000] OK | Desinfetante Multisuperficies Power Action Lavanda Veja 1l | Pão de Açúcar - Colinas | iFood | pao de acucar   colinas jardim das colinas | R$ n/d
+2026-05-22 21:03:47 [ INFO] o.e.c.service.OrchestratorService - [194/1000] OK | Cloro Gel Original Vim 700ml | Carrefour Hiper - Pamplona. | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 21:03:47 [ INFO] o.e.c.service.OrchestratorService - [195/1000] OK | Limpador Sanitário Gel Marine Pato 500ml | Pão de Açúcar - Águas Claras | iFood | pao de acucar   aguas claras sul aguas claras | R$ n/d
+2026-05-22 21:03:48 [ INFO] o.e.c.service.OrchestratorService - [196/1000] OK | Analgésico Tylenol Cartucho 750mg 10 Comprimidos | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:03:48 [ INFO] o.e.c.service.OrchestratorService - [197/1000] OK | Complemento Alimentar Sabor Chocolate Sustagen Kids 900g | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 21:03:48 [ INFO] o.e.c.service.OrchestratorService - [198/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 21:03:48 [ INFO] o.e.c.service.OrchestratorService - [199/1000] OK | Limpador Multiuso Perfumado Jojo Moderna E Poderosa Veja 500ml | Pão de Açúcar - Campinas Souza | iFood | pao de acucar   campinas souza souzas | R$ n/d
+2026-05-22 21:03:49 [ INFO] o.e.c.service.OrchestratorService - [200/1000] OK | Pomada Baby 60g | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 21:03:49 [ INFO] o.e.c.service.CsvWriterService - CSV salvo em: output/products_output.csv (200 registros)
+2026-05-22 21:03:49 [ INFO] o.e.c.service.OrchestratorService - [checkpoint] 200 registros salvos
+2026-05-22 21:03:49 [ INFO] o.e.c.service.OrchestratorService - [201/1000] OK | Preservativo Íntimo Mais Fino - 16 Unidades  Olla Sensitive | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 21:03:49 [ INFO] o.e.c.service.OrchestratorService - [202/1000] OK | Raia - Vila Olimpia - B - 403 | SAO PAULO | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 21:03:50 [ INFO] o.e.c.service.OrchestratorService - [203/1000] OK | Neutralizador De Odores Marcante & Envolvente Veja Perfumes Especiais Frasco 2l | Pão de Açúcar - Águas Claras | iFood | pao de acucar   aguas claras sul aguas claras | R$ n/d
+2026-05-22 21:03:50 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/desativada-fenix---carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=76c184bc-1df1-4b60-bec6-5f471b623b23
+2026-05-22 21:03:50 [ INFO] o.e.c.service.OrchestratorService - [204/1000] OK | Raia - Vila Olimpia - B - 403 | SAO PAULO | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 21:03:50 [ WARN] o.e.c.service.OrchestratorService - [205/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 21:03:50 [ INFO] o.e.c.service.OrchestratorService - [206/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 21:03:51 [ INFO] o.e.c.service.OrchestratorService - [207/1000] OK | Naldecon Pack Dia e Noite - Blíster 6 Comprimidos | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 21:03:51 [ INFO] o.e.c.service.OrchestratorService - [208/1000] OK | Preservativo Anatômico Sem Uso de Látex Jontex Pele com Pele | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:03:51 [ INFO] o.e.c.service.OrchestratorService - [209/1000] OK | Limpador Veja com Álcool Limpeza Pesada Original 500ml | Pão de Açúcar - Águas Claras | iFood | pao de acucar   aguas claras sul aguas claras | R$ n/d
+2026-05-22 21:03:51 [ INFO] o.e.c.service.OrchestratorService - [210/1000] OK | Preservativo Lubrificado 8 Unidades - Jontex | Carrefour Hiper - Pamplona. | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 21:03:52 [ INFO] o.e.c.service.OrchestratorService - [211/1000] OK | Raia - Vila Olimpia - B - 403 | SAO PAULO | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 21:03:52 [ INFO] o.e.c.service.OrchestratorService - [212/1000] OK | Limpador Veja Desengordura Rápido Limão 500ml Oferta | Carrefour Hiper - Pamplona. | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 21:03:52 [ INFO] o.e.c.service.OrchestratorService - [213/1000] OK | Desodorizador Sanitário Pastilha Adesiva Lavanda Pato 3un | Carrefour Hiper - Porto Alegre | iFood | carrefour hiper   porto alegre partenon | R$ n/d
+2026-05-22 21:03:52 [ INFO] o.e.c.service.OrchestratorService - [214/1000] OK | Multiuso Cremoso Original Cif 250ml | Pão de Açúcar - Colinas | iFood | pao de acucar   colinas jardim das colinas | R$ n/d
+2026-05-22 21:03:53 [ INFO] o.e.c.service.OrchestratorService - [215/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:03:53 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/desativada-fenix---carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=f1c41fc8-0612-451c-9b95-e650999459d5
+2026-05-22 21:03:53 [ INFO] o.e.c.service.OrchestratorService - [216/1000] OK | Limpador Perfumado Veja Gotas de Perfume Alecrim 100ml | Carrefour Hiper - Pamplona. | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 21:03:53 [ INFO] o.e.c.service.OrchestratorService - [217/1000] OK | Dorflex uno para enxaqueca dipirona monoidratada 1g 10 comprimidos | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 21:03:53 [ WARN] o.e.c.service.OrchestratorService - [218/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 21:03:55 [ INFO] o.e.c.service.OrchestratorService - [219/1000] OK | Desinfetante Multiuso Power Fusion Coco Veja 500ml | Pão de Açúcar - Colinas | iFood | pao de acucar   colinas jardim das colinas | R$ n/d
+2026-05-22 21:03:55 [ INFO] o.e.c.service.OrchestratorService - [220/1000] OK | Limpador Multiuso Original Gold Veja 500ml | Carrefour Hiper - Pamplona. | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 21:03:55 [ INFO] o.e.c.service.OrchestratorService - [221/1000] OK | Preservativo Anatômico Sem Uso de Látex Jontex Pele com Pele | Carrefour Hiper - Pamplona. | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 21:03:56 [ INFO] o.e.c.service.OrchestratorService - [222/1000] OK | Carrefour Hiper - Giovani Gronchi | SAO PAULO | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 21:03:56 [ INFO] o.e.c.service.OrchestratorService - [223/1000] OK | Bloco Sanitário Caixa Acoplada Harpic Marine 2un | Pão de Açúcar - Águas Claras | iFood | pao de acucar   aguas claras sul aguas claras | R$ n/d
+2026-05-22 21:03:56 [ INFO] o.e.c.service.OrchestratorService - [224/1000] OK | Desinfetante Sanitário Líquido Power Plus Marine Harpic 500ml | Pão de Açúcar - Águas Claras | iFood | pao de acucar   aguas claras sul aguas claras | R$ n/d
+2026-05-22 21:06:49 [ INFO] o.e.c.CrawlerColetaApplication - Starting CrawlerColetaApplication using Java 17.0.3 with PID 21616 (C:\Users\Usuario\IdeaProjects\Crawler_Coleta\target\classes started by Usuario in C:\Users\Usuario\IdeaProjects\Crawler_Coleta)
+2026-05-22 21:06:49 [ INFO] o.e.c.CrawlerColetaApplication - No active profile set, falling back to 1 default profile: "default"
+2026-05-22 21:06:51 [ INFO] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-05-22 21:06:52 [ INFO] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-05-22 21:06:52 [ INFO] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-05-22 21:06:52 [ INFO] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.31]
+2026-05-22 21:06:52 [ INFO] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-05-22 21:06:52 [ INFO] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2728 ms
+2026-05-22 21:06:53 [ INFO] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-05-22 21:06:53 [ INFO] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-05-22 21:06:53 [ INFO] o.e.c.CrawlerColetaApplication - Started CrawlerColetaApplication in 5.573 seconds (process running for 7.827)
+2026-05-22 21:06:53 [ INFO] o.e.c.CrawlerColetaApplication - Iniciando Crawler iFood...
+2026-05-22 21:06:53 [ INFO] o.e.c.service.CsvReaderService - Total de URLs carregadas: 1000
+2026-05-22 21:06:53 [ INFO] o.e.c.service.OrchestratorService - === Iniciando coleta de 1000 URLs | 3 threads ===
+2026-05-22 21:06:54 [ INFO] o.e.c.service.OrchestratorService - [1/1000] OK | Tira Manchas em Pó Vanish Multi Power Oxi Action Refil Econômico Para Roupas Coloridas 1kg | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 21:06:54 [ INFO] o.e.c.service.OrchestratorService - [2/1000] OK | Desengordurante Spray Veja Cozinha Limão Oferta 500ml | Pão de Açúcar - Águas Claras | iFood | pao de acucar   aguas claras sul aguas claras | R$ n/d
+2026-05-22 21:06:54 [ INFO] o.e.c.service.OrchestratorService - [3/1000] OK | Carrefour Hiper - Giovani Gronchi | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 21:06:54 [ INFO] o.e.c.service.OrchestratorService - [4/1000] OK | Limpa Vidros Spray Vidrex Tradicional Veja Refil 500ml | Carrefour Hiper - Pamplona. | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 21:06:54 [ INFO] o.e.c.service.OrchestratorService - [5/1000] OK | Limpador Diluível Fresh Lemon Ajax 1l | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 21:06:55 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/desativada-fenix---carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=8f02fa34-f635-4f30-b7f8-d5ba48eb28af
+2026-05-22 21:06:55 [ WARN] o.e.c.service.OrchestratorService - [6/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 21:06:55 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=dff7c649-3ed8-41c4-b865-304e130a7bb5
+2026-05-22 21:06:55 [ WARN] o.e.c.service.OrchestratorService - [7/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 21:06:55 [ INFO] o.e.c.service.OrchestratorService - [8/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | FORTALEZA | R$ n/d
+2026-05-22 21:06:55 [ INFO] o.e.c.service.OrchestratorService - [9/1000] OK | Veja Limpeza Pesada 2x1 500ml Cloro Ativo | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 21:06:55 [ INFO] o.e.c.service.OrchestratorService - [10/1000] OK | Preservativo Lubrificado 3 Unidades - Jontex | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 21:06:55 [ INFO] o.e.c.service.OrchestratorService - [11/1000] OK | Raia - Vila Olimpia - B - 403 | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 21:06:55 [ INFO] o.e.c.service.OrchestratorService - [12/1000] OK | Drogaria São Paulo - Clodomiro Amazonas | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 21:06:55 [ INFO] o.e.c.service.OrchestratorService - [13/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 21:06:55 [ INFO] o.e.c.service.OrchestratorService - [14/1000] OK | Limpador Para Banheiro X14 Tira Limo Refil Veja 500ml | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 21:06:55 [ INFO] o.e.c.service.OrchestratorService - [15/1000] OK | Sustagen Senior Complemento Alimentar 50+ Sem Sabor Lata 740g | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 21:06:55 [ INFO] o.e.c.service.OrchestratorService - [16/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 21:06:55 [ INFO] o.e.c.service.OrchestratorService - [17/1000] OK | Drogaria São Paulo - Clodomiro Amazonas | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 21:06:55 [ INFO] o.e.c.service.OrchestratorService - [18/1000] OK | Preservativo Intimo Mais Fino 16 Unidades  Jontex Sensitive | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:06:55 [ INFO] o.e.c.service.OrchestratorService - [19/1000] OK | Preservativo Camisinha Jontex Sensitive Leve 8 Pague 7 | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 21:06:55 [ INFO] o.e.c.service.OrchestratorService - [20/1000] OK | Fórmula Infantil Ninho Fases 1+ Nestlé 1 a 3 Anos 800g | Pão de Açúcar - Campinas Souza | iFood | pao de acucar   campinas souza souzas | R$ n/d
+2026-05-22 21:06:56 [ INFO] o.e.c.service.OrchestratorService - [21/1000] OK | Bepantol Baby Creme 30g 15% Desconto | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 21:06:56 [ INFO] o.e.c.service.OrchestratorService - [22/1000] OK | Pão de Açúcar - Campinas Souza | CAMPINAS | iFood | CAMPINAS | R$ n/d
+2026-05-22 21:06:56 [ INFO] o.e.c.service.OrchestratorService - [23/1000] OK | Tira Manchas em Barra Vanish Roupas Brancas 75g | Carrefour Hiper - Porto Alegre | iFood | carrefour hiper   porto alegre partenon | R$ n/d
+2026-05-22 21:06:56 [ INFO] o.e.c.service.OrchestratorService - [24/1000] OK | Cera Fria Veet Pure & Fresh Pernas e Corpo 12un | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 21:06:56 [ INFO] o.e.c.service.OrchestratorService - [25/1000] OK | Limpador Perfumado Veja Águas do Maranhão 2L | Pão de Açúcar - Colinas | iFood | pao de acucar   colinas jardim das colinas | R$ n/d
+2026-05-22 21:06:56 [ INFO] o.e.c.service.OrchestratorService - [26/1000] OK | Formula Infantil Nan a.R. Espessar 800g | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 21:06:56 [ INFO] o.e.c.service.OrchestratorService - [27/1000] OK | Suplemento Alimentar Nutren Senior Chocolate 370g | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 21:06:56 [ INFO] o.e.c.service.OrchestratorService - [28/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | FORTALEZA | R$ n/d
+2026-05-22 21:06:56 [ INFO] o.e.c.service.OrchestratorService - [29/1000] OK | Pedra Sanitária Harpic Lavanda Super Economia 25g | Pão de Açúcar - Campinas Souza | iFood | pao de acucar   campinas souza souzas | R$ n/d
+2026-05-22 21:06:57 [ INFO] o.e.c.service.OrchestratorService - [30/1000] OK | Simeticona 125mg com 10 Cápsulas Gelatinosas Genérico Medley | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 21:06:57 [ INFO] o.e.c.service.OrchestratorService - [31/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | FORTALEZA | R$ n/d
+2026-05-22 21:06:57 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=6102fd84-9f7f-40cd-b1cc-581201bb29b1
+2026-05-22 21:06:57 [ WARN] o.e.c.service.OrchestratorService - [32/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 21:06:57 [ INFO] o.e.c.service.OrchestratorService - [33/1000] OK | Pão de Açúcar - Águas Claras | BRASILIA | iFood | BRASILIA | R$ n/d
+2026-05-22 21:06:57 [ INFO] o.e.c.service.OrchestratorService - [34/1000] OK | Preservativo Lubrificado 8 Unidades - Jontex | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 21:06:57 [ INFO] o.e.c.service.OrchestratorService - [35/1000] OK | Raia - Vila Olimpia - B - 403 | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 21:06:57 [ INFO] o.e.c.service.OrchestratorService - [36/1000] OK | Drogaria São Paulo - Clodomiro Amazonas | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 21:06:57 [ INFO] o.e.c.service.OrchestratorService - [37/1000] OK | Carrefour Hiper - Asa Norte | BRASILIA | iFood | BRASILIA | R$ n/d
+2026-05-22 21:06:57 [ INFO] o.e.c.service.OrchestratorService - [38/1000] OK | Limpador Perfumado Veja Gotas de Perfume Alecrim 100ml | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 21:06:57 [ INFO] o.e.c.service.OrchestratorService - [39/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | FORTALEZA | R$ n/d
+2026-05-22 21:06:57 [ INFO] o.e.c.service.OrchestratorService - [40/1000] OK | Preservativo Camisinha Olla Lubrificado Leve 8 Pague 6un | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 21:06:57 [ INFO] o.e.c.service.OrchestratorService - [41/1000] OK | Benegrip multi dia com 12 comprimidos | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:06:58 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/desativada-fenix---carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=065b4d0e-d9c3-4ac8-911d-10a8e8427d03
+2026-05-22 21:06:58 [ WARN] o.e.c.service.OrchestratorService - [42/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 21:06:58 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/desativada-fenix---carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=e7127cbf-c743-4f26-bbe3-74d681f95e0b
+2026-05-22 21:06:58 [ WARN] o.e.c.service.OrchestratorService - [43/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 21:06:58 [ INFO] o.e.c.service.OrchestratorService - [44/1000] OK | Suplemento Alimentar Nutren Kids Baunilha 350g | Carrefour Hiper - Porto Alegre | iFood | carrefour hiper   porto alegre partenon | R$ n/d
+2026-05-22 21:06:58 [ INFO] o.e.c.service.OrchestratorService - [45/1000] OK | Bloco Higiênico Harpic Lavanda 26g Oferta 2un | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 21:06:58 [ INFO] o.e.c.service.OrchestratorService - [46/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 21:06:58 [ INFO] o.e.c.service.OrchestratorService - [47/1000] OK | Raia - Vila Olimpia - B - 403 | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 21:06:58 [ INFO] o.e.c.service.OrchestratorService - [48/1000] OK | Desinfetante Power Action Lavanda Veja 500ml | Pão de Açúcar - Campinas Souza | iFood | pao de acucar   campinas souza souzas | R$ n/d
+2026-05-22 21:06:58 [ INFO] o.e.c.service.OrchestratorService - [49/1000] OK | Carrefour Hiper - Giovani Gronchi | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 21:06:58 [ INFO] o.e.c.service.OrchestratorService - [50/1000] OK | Limpador Multiuso Veja Gold Original 750ml Embalagem Econômica | Pão de Açúcar - Colinas | iFood | pao de acucar   colinas jardim das colinas | R$ n/d
+2026-05-22 21:06:58 [ INFO] o.e.c.service.OrchestratorService - [51/1000] OK | Limpador Perfumado Águas Maranhenses Veja 1l | Pão de Açúcar - Águas Claras | iFood | pao de acucar   aguas claras sul aguas claras | R$ n/d
+2026-05-22 21:06:58 [ INFO] o.e.c.service.OrchestratorService - [52/1000] OK | Complemento alimentar sustagen adultos+ sabor morango lata 400g | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:06:58 [ INFO] o.e.c.service.OrchestratorService - [53/1000] OK | Limpa Vidros Spray Vidrex Cristal Veja 500ml | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 21:06:58 [ INFO] o.e.c.service.OrchestratorService - [54/1000] OK | Limpa Vidros Spray Vidrex Tradicional Veja 500ml | Carrefour Hiper - Porto Alegre | iFood | carrefour hiper   porto alegre partenon | R$ n/d
+2026-05-22 21:06:58 [ INFO] o.e.c.service.OrchestratorService - [55/1000] OK | Pomada Baby 120g | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 21:06:58 [ INFO] o.e.c.service.OrchestratorService - [56/1000] OK | Sustagen chocolate 400g | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:06:58 [ INFO] o.e.c.service.OrchestratorService - [57/1000] OK | Tira Manchas Em Pó Crystal White Oxi Action Para Roupas Brancas Vanish 240g Refil Econômico | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 21:06:58 [ INFO] o.e.c.service.OrchestratorService - [58/1000] OK | Limpador Desengordurante Limão Veja 500ml | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 21:06:58 [ INFO] o.e.c.service.OrchestratorService - [59/1000] OK | Advil Ibuprofeno 400mg 16 Cápsulas | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:06:59 [ INFO] o.e.c.service.OrchestratorService - [60/1000] OK | Drogaria São Paulo - Clodomiro Amazonas | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 21:06:59 [ INFO] o.e.c.service.OrchestratorService - [61/1000] OK | Preservativo Largo e Extra Fino 6 Un - Jontex Xl Sensitive | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 21:06:59 [ INFO] o.e.c.service.OrchestratorService - [62/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 21:07:00 [ INFO] o.e.c.service.OrchestratorService - [63/1000] OK | Raia - Vila Olimpia - B - 403 | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 21:07:00 [ INFO] o.e.c.service.OrchestratorService - [64/1000] OK | Complemento Alimentar Sabor Chocolate Sustagen Kids 190g | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 21:07:00 [ INFO] o.e.c.service.OrchestratorService - [65/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | FORTALEZA | R$ n/d
+2026-05-22 21:07:00 [ INFO] o.e.c.service.OrchestratorService - [66/1000] OK | Preservativo com Sensação de Não Usar Nada - 8 Uni Prudence | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 21:07:00 [ INFO] o.e.c.service.OrchestratorService - [67/1000] OK | Luftagastro Sachê Líquido 12un 10ml Cada | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 21:07:00 [ INFO] o.e.c.service.OrchestratorService - [68/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | FORTALEZA | R$ n/d
+2026-05-22 21:07:01 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/desativada-fenix---carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=803279c4-0808-47d9-8338-f3aee99b2252
+2026-05-22 21:07:01 [ WARN] o.e.c.service.OrchestratorService - [69/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 21:07:01 [ INFO] o.e.c.service.OrchestratorService - [70/1000] OK | Suplemento Alimentar Nutren Senior Chocolate 370g | Carrefour Hiper - Pamplona. | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 21:24:49 [ INFO] o.e.c.CrawlerColetaApplication - Starting CrawlerColetaApplication using Java 17.0.3 with PID 19276 (C:\Users\Usuario\IdeaProjects\Crawler_Coleta\target\classes started by Usuario in C:\Users\Usuario\IdeaProjects\Crawler_Coleta)
+2026-05-22 21:24:49 [ INFO] o.e.c.CrawlerColetaApplication - No active profile set, falling back to 1 default profile: "default"
+2026-05-22 21:24:52 [ INFO] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-05-22 21:24:52 [ INFO] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-05-22 21:24:52 [ INFO] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-05-22 21:24:52 [ INFO] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.31]
+2026-05-22 21:24:52 [ INFO] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-05-22 21:24:52 [ INFO] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2951 ms
+2026-05-22 21:24:53 [ INFO] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-05-22 21:24:53 [ INFO] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-05-22 21:24:53 [ INFO] o.e.c.CrawlerColetaApplication - Started CrawlerColetaApplication in 5.844 seconds (process running for 7.705)
+2026-05-22 21:24:53 [ INFO] o.e.c.CrawlerColetaApplication - Iniciando Crawler iFood...
+2026-05-22 21:24:53 [ INFO] o.e.c.service.CsvReaderService - Total de URLs carregadas: 1000
+2026-05-22 21:24:53 [ INFO] o.e.c.service.OrchestratorService - === Iniciando coleta de 1000 URLs | 3 threads ===
+2026-05-22 21:24:55 [ INFO] o.e.c.service.OrchestratorService - [1/1000] OK | Tira Manchas em Pó Vanish Multi Power Oxi Action Refil Econômico Para Roupas Coloridas 1kg | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 21:24:55 [ INFO] o.e.c.service.OrchestratorService - [2/1000] OK | Desengordurante Spray Veja Cozinha Limão Oferta 500ml | Pão de Açúcar - Águas Claras | iFood | pao de acucar   aguas claras sul aguas claras | R$ n/d
+2026-05-22 21:24:55 [ INFO] o.e.c.service.OrchestratorService - [3/1000] OK | Carrefour Hiper - Giovani Gronchi | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 21:24:55 [ INFO] o.e.c.service.OrchestratorService - [4/1000] OK | Limpa Vidros Spray Vidrex Tradicional Veja Refil 500ml | Carrefour Hiper - Pamplona. | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 21:24:55 [ INFO] o.e.c.service.OrchestratorService - [5/1000] OK | Limpador Diluível Fresh Lemon Ajax 1l | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 21:24:55 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/desativada-fenix---carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=8f02fa34-f635-4f30-b7f8-d5ba48eb28af
+2026-05-22 21:24:55 [ WARN] o.e.c.service.OrchestratorService - [6/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 21:24:55 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=dff7c649-3ed8-41c4-b865-304e130a7bb5
+2026-05-22 21:24:55 [ WARN] o.e.c.service.OrchestratorService - [7/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 21:24:55 [ INFO] o.e.c.service.OrchestratorService - [8/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | FORTALEZA | R$ n/d
+2026-05-22 21:24:55 [ INFO] o.e.c.service.OrchestratorService - [9/1000] OK | Veja Limpeza Pesada 2x1 500ml Cloro Ativo | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 21:24:56 [ INFO] o.e.c.service.OrchestratorService - [10/1000] OK | Preservativo Lubrificado 3 Unidades - Jontex | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 21:24:56 [ INFO] o.e.c.service.OrchestratorService - [11/1000] OK | Raia - Vila Olimpia - B - 403 | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 21:24:56 [ INFO] o.e.c.service.OrchestratorService - [12/1000] OK | Drogaria São Paulo - Clodomiro Amazonas | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 21:24:56 [ INFO] o.e.c.service.OrchestratorService - [13/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 21:24:56 [ INFO] o.e.c.service.OrchestratorService - [14/1000] OK | Limpador Para Banheiro X14 Tira Limo Refil Veja 500ml | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 21:24:56 [ INFO] o.e.c.service.OrchestratorService - [15/1000] OK | Sustagen Senior Complemento Alimentar 50+ Sem Sabor Lata 740g | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 21:24:56 [ INFO] o.e.c.service.OrchestratorService - [16/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 21:24:56 [ INFO] o.e.c.service.OrchestratorService - [17/1000] OK | Drogaria São Paulo - Clodomiro Amazonas | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 21:24:56 [ INFO] o.e.c.service.OrchestratorService - [18/1000] OK | Preservativo Intimo Mais Fino 16 Unidades  Jontex Sensitive | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:24:56 [ INFO] o.e.c.service.OrchestratorService - [19/1000] OK | Preservativo Camisinha Jontex Sensitive Leve 8 Pague 7 | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 21:24:56 [ INFO] o.e.c.service.OrchestratorService - [20/1000] OK | Fórmula Infantil Ninho Fases 1+ Nestlé 1 a 3 Anos 800g | Pão de Açúcar - Campinas Souza | iFood | pao de acucar   campinas souza souzas | R$ n/d
+2026-05-22 21:24:57 [ INFO] o.e.c.service.OrchestratorService - [21/1000] OK | Bepantol Baby Creme 30g 15% Desconto | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 21:24:57 [ INFO] o.e.c.service.OrchestratorService - [22/1000] OK | Pão de Açúcar - Campinas Souza | CAMPINAS | iFood | CAMPINAS | R$ n/d
+2026-05-22 21:24:57 [ INFO] o.e.c.service.OrchestratorService - [23/1000] OK | Tira Manchas em Barra Vanish Roupas Brancas 75g | Carrefour Hiper - Porto Alegre | iFood | carrefour hiper   porto alegre partenon | R$ n/d
+2026-05-22 21:24:57 [ INFO] o.e.c.service.OrchestratorService - [24/1000] OK | Cera Fria Veet Pure & Fresh Pernas e Corpo 12un | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 21:24:57 [ INFO] o.e.c.service.OrchestratorService - [25/1000] OK | Limpador Perfumado Veja Águas do Maranhão 2L | Pão de Açúcar - Colinas | iFood | pao de acucar   colinas jardim das colinas | R$ n/d
+2026-05-22 21:24:57 [ INFO] o.e.c.service.OrchestratorService - [26/1000] OK | Formula Infantil Nan a.R. Espessar 800g | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 21:24:57 [ INFO] o.e.c.service.OrchestratorService - [27/1000] OK | Suplemento Alimentar Nutren Senior Chocolate 370g | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 21:24:57 [ INFO] o.e.c.service.OrchestratorService - [28/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | FORTALEZA | R$ n/d
+2026-05-22 21:24:57 [ INFO] o.e.c.service.OrchestratorService - [29/1000] OK | Pedra Sanitária Harpic Lavanda Super Economia 25g | Pão de Açúcar - Campinas Souza | iFood | pao de acucar   campinas souza souzas | R$ n/d
+2026-05-22 21:24:57 [ INFO] o.e.c.service.OrchestratorService - [30/1000] OK | Simeticona 125mg com 10 Cápsulas Gelatinosas Genérico Medley | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 21:24:57 [ INFO] o.e.c.service.OrchestratorService - [31/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | FORTALEZA | R$ n/d
+2026-05-22 21:24:57 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=6102fd84-9f7f-40cd-b1cc-581201bb29b1
+2026-05-22 21:24:57 [ WARN] o.e.c.service.OrchestratorService - [32/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 21:24:57 [ INFO] o.e.c.service.OrchestratorService - [33/1000] OK | Pão de Açúcar - Águas Claras | BRASILIA | iFood | BRASILIA | R$ n/d
+2026-05-22 21:24:58 [ INFO] o.e.c.service.OrchestratorService - [34/1000] OK | Preservativo Lubrificado 8 Unidades - Jontex | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 21:24:58 [ INFO] o.e.c.service.OrchestratorService - [35/1000] OK | Raia - Vila Olimpia - B - 403 | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 21:24:58 [ INFO] o.e.c.service.OrchestratorService - [36/1000] OK | Drogaria São Paulo - Clodomiro Amazonas | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 21:24:58 [ INFO] o.e.c.service.OrchestratorService - [37/1000] OK | Carrefour Hiper - Asa Norte | BRASILIA | iFood | BRASILIA | R$ n/d
+2026-05-22 21:24:58 [ INFO] o.e.c.service.OrchestratorService - [38/1000] OK | Limpador Perfumado Veja Gotas de Perfume Alecrim 100ml | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 21:24:58 [ INFO] o.e.c.service.OrchestratorService - [39/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | FORTALEZA | R$ n/d
+2026-05-22 21:24:58 [ INFO] o.e.c.service.OrchestratorService - [40/1000] OK | Preservativo Camisinha Olla Lubrificado Leve 8 Pague 6un | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 21:24:58 [ INFO] o.e.c.service.OrchestratorService - [41/1000] OK | Benegrip multi dia com 12 comprimidos | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:24:58 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/desativada-fenix---carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=065b4d0e-d9c3-4ac8-911d-10a8e8427d03
+2026-05-22 21:24:58 [ WARN] o.e.c.service.OrchestratorService - [42/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 21:24:59 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/desativada-fenix---carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=e7127cbf-c743-4f26-bbe3-74d681f95e0b
+2026-05-22 21:24:59 [ WARN] o.e.c.service.OrchestratorService - [43/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 21:24:59 [ INFO] o.e.c.service.OrchestratorService - [44/1000] OK | Suplemento Alimentar Nutren Kids Baunilha 350g | Carrefour Hiper - Porto Alegre | iFood | carrefour hiper   porto alegre partenon | R$ n/d
+2026-05-22 21:24:59 [ INFO] o.e.c.service.OrchestratorService - [45/1000] OK | Bloco Higiênico Harpic Lavanda 26g Oferta 2un | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 21:24:59 [ INFO] o.e.c.service.OrchestratorService - [46/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 21:24:59 [ INFO] o.e.c.service.OrchestratorService - [47/1000] OK | Raia - Vila Olimpia - B - 403 | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 21:24:59 [ INFO] o.e.c.service.OrchestratorService - [48/1000] OK | Desinfetante Power Action Lavanda Veja 500ml | Pão de Açúcar - Campinas Souza | iFood | pao de acucar   campinas souza souzas | R$ n/d
+2026-05-22 21:24:59 [ INFO] o.e.c.service.OrchestratorService - [49/1000] OK | Carrefour Hiper - Giovani Gronchi | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 21:24:59 [ INFO] o.e.c.service.OrchestratorService - [50/1000] OK | Limpador Multiuso Veja Gold Original 750ml Embalagem Econômica | Pão de Açúcar - Colinas | iFood | pao de acucar   colinas jardim das colinas | R$ n/d
+2026-05-22 21:24:59 [ INFO] o.e.c.service.OrchestratorService - [51/1000] OK | Limpador Perfumado Águas Maranhenses Veja 1l | Pão de Açúcar - Águas Claras | iFood | pao de acucar   aguas claras sul aguas claras | R$ n/d
+2026-05-22 21:24:59 [ INFO] o.e.c.service.OrchestratorService - [52/1000] OK | Complemento alimentar sustagen adultos+ sabor morango lata 400g | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:24:59 [ INFO] o.e.c.service.OrchestratorService - [53/1000] OK | Limpa Vidros Spray Vidrex Cristal Veja 500ml | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 21:24:59 [ INFO] o.e.c.service.OrchestratorService - [54/1000] OK | Limpa Vidros Spray Vidrex Tradicional Veja 500ml | Carrefour Hiper - Porto Alegre | iFood | carrefour hiper   porto alegre partenon | R$ n/d
+2026-05-22 21:24:59 [ INFO] o.e.c.service.OrchestratorService - [55/1000] OK | Pomada Baby 120g | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 21:24:59 [ INFO] o.e.c.service.OrchestratorService - [56/1000] OK | Sustagen chocolate 400g | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:24:59 [ INFO] o.e.c.service.OrchestratorService - [57/1000] OK | Tira Manchas Em Pó Crystal White Oxi Action Para Roupas Brancas Vanish 240g Refil Econômico | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 21:24:59 [ INFO] o.e.c.service.OrchestratorService - [58/1000] OK | Limpador Desengordurante Limão Veja 500ml | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 21:24:59 [ INFO] o.e.c.service.OrchestratorService - [59/1000] OK | Advil Ibuprofeno 400mg 16 Cápsulas | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:24:59 [ INFO] o.e.c.service.OrchestratorService - [60/1000] OK | Drogaria São Paulo - Clodomiro Amazonas | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 21:24:59 [ INFO] o.e.c.service.OrchestratorService - [61/1000] OK | Preservativo Largo e Extra Fino 6 Un - Jontex Xl Sensitive | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 21:24:59 [ INFO] o.e.c.service.OrchestratorService - [62/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 21:25:00 [ INFO] o.e.c.service.OrchestratorService - [63/1000] OK | Raia - Vila Olimpia - B - 403 | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 21:25:00 [ INFO] o.e.c.service.OrchestratorService - [64/1000] OK | Complemento Alimentar Sabor Chocolate Sustagen Kids 190g | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 21:25:00 [ INFO] o.e.c.service.OrchestratorService - [65/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | FORTALEZA | R$ n/d
+2026-05-22 21:25:00 [ INFO] o.e.c.service.OrchestratorService - [66/1000] OK | Preservativo com Sensação de Não Usar Nada - 8 Uni Prudence | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 21:25:00 [ INFO] o.e.c.service.OrchestratorService - [67/1000] OK | Luftagastro Sachê Líquido 12un 10ml Cada | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 21:25:00 [ INFO] o.e.c.service.OrchestratorService - [68/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | FORTALEZA | R$ n/d
+2026-05-22 21:25:00 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/desativada-fenix---carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=803279c4-0808-47d9-8338-f3aee99b2252
+2026-05-22 21:25:00 [ WARN] o.e.c.service.OrchestratorService - [69/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 21:25:00 [ INFO] o.e.c.service.OrchestratorService - [70/1000] OK | Suplemento Alimentar Nutren Senior Chocolate 370g | Carrefour Hiper - Pamplona. | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 21:25:01 [ INFO] o.e.c.service.OrchestratorService - [71/1000] OK | Novalgina dipirona sódica 1g com 10 comprimidos | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 21:25:01 [ INFO] o.e.c.service.OrchestratorService - [72/1000] OK | Limpador Diluível Ajax Fresh Lemon 1000ml | Pão de Açúcar - Colinas | iFood | pao de acucar   colinas jardim das colinas | R$ n/d
+2026-05-22 21:25:01 [ INFO] o.e.c.service.OrchestratorService - [73/1000] OK | Drogaria São Paulo - Clodomiro Amazonas | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 21:25:01 [ INFO] o.e.c.service.OrchestratorService - [74/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | FORTALEZA | R$ n/d
+2026-05-22 21:25:01 [ INFO] o.e.c.service.OrchestratorService - [75/1000] OK | Limpador Cozinha Removedor de Gorduras Cif 500ml | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 21:25:01 [ INFO] o.e.c.service.OrchestratorService - [76/1000] OK | Raia - Vila Olimpia - B - 403 | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 21:25:01 [ INFO] o.e.c.service.OrchestratorService - [77/1000] OK | Limpador Veja Limpeza Pesada Cloro Ativo 1l Oferta | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 21:25:01 [ INFO] o.e.c.service.OrchestratorService - [78/1000] OK | Detergente Sanitário Bloco Para Caixa Acoplada Marine Pato 40g | Pão de Açúcar - Águas Claras | iFood | pao de acucar   aguas claras sul aguas claras | R$ n/d
+2026-05-22 21:25:01 [ INFO] o.e.c.service.OrchestratorService - [79/1000] OK | Limpador Veja Antibac Oxi Ativo 500ml Spray Oferta | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 21:25:01 [ INFO] o.e.c.service.OrchestratorService - [80/1000] OK | Carrefour Hiper - Asa Norte | BRASILIA | iFood | BRASILIA | R$ n/d
+2026-05-22 21:25:01 [ INFO] o.e.c.service.OrchestratorService - [81/1000] OK | Limpador Tradicional Fresh Ajax 500ml | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 21:25:01 [ INFO] o.e.c.service.OrchestratorService - [82/1000] OK | Complemento Alimentar Sustagen Kids Chocolate Lata 350g | Pão de Açúcar - Águas Claras | iFood | pao de acucar   aguas claras sul aguas claras | R$ n/d
+2026-05-22 21:25:01 [ INFO] o.e.c.service.OrchestratorService - [83/1000] OK | Complemento Alimentar Sustagen Kids Sabor Baunilha 350g | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 21:25:01 [ INFO] o.e.c.service.OrchestratorService - [84/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 21:25:01 [ INFO] o.e.c.service.OrchestratorService - [85/1000] OK | Limpador Limpeza Pesada Bicarbonato Com Álcool Limão Veja Power Fusion Frasco 950ml | Pão de Açúcar - Campinas Souza | iFood | pao de acucar   campinas souza souzas | R$ n/d
+2026-05-22 21:25:01 [ INFO] o.e.c.service.OrchestratorService - [86/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | FORTALEZA | R$ n/d
+2026-05-22 21:25:01 [ INFO] o.e.c.service.OrchestratorService - [87/1000] OK | Desinfetante Sanitário em Gel Harpic Marine 750ml | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 21:25:02 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/desativada-fenix---carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=c875b928-b9ae-4e0e-86a7-be4af0a0b046
+2026-05-22 21:25:02 [ WARN] o.e.c.service.OrchestratorService - [88/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 21:25:02 [ INFO] o.e.c.service.OrchestratorService - [89/1000] OK | Drogaria São Paulo - Clodomiro Amazonas | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 21:25:02 [ INFO] o.e.c.service.OrchestratorService - [90/1000] OK | Limpador Banheiro Sem Cloro Cif Gatilho 500ml | Carrefour Hiper - Pamplona. | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 21:25:02 [ INFO] o.e.c.service.OrchestratorService - [91/1000] OK | Limpador Perfumado Concentrado Água Marinha Veja Gotas de Perfume Frasco 100ml | Pão de Açúcar - Colinas | iFood | pao de acucar   colinas jardim das colinas | R$ n/d
+2026-05-22 21:25:02 [ INFO] o.e.c.service.OrchestratorService - [92/1000] OK | Carrefour Hiper - Giovani Gronchi | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 21:25:02 [ INFO] o.e.c.service.OrchestratorService - [93/1000] OK | Super Desengordurante Veja Power Gel Laranja 500ml | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 21:25:02 [ INFO] o.e.c.service.OrchestratorService - [94/1000] OK | Detergente Para Lava Louças em Tabletes Finish Quantum All In 1 com 26 Unidades | Carrefour Hiper - Porto Alegre | iFood | carrefour hiper   porto alegre partenon | R$ n/d
+2026-05-22 21:25:02 [ INFO] o.e.c.service.OrchestratorService - [95/1000] OK | Pedra Sanitária Harpic Aroma Plus Cloro 1un | Carrefour Hiper - Porto Alegre | iFood | carrefour hiper   porto alegre partenon | R$ n/d
+2026-05-22 21:25:02 [ INFO] o.e.c.service.OrchestratorService - [96/1000] OK | Presevativo Prudence Efeito Retardante Leve 8 Pague 6 | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 21:25:02 [ INFO] o.e.c.service.OrchestratorService - [97/1000] OK | Limpa Vidro Veja Vidrex Tradicional 500ml | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 21:25:02 [ INFO] o.e.c.service.OrchestratorService - [98/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | FORTALEZA | R$ n/d
+2026-05-22 21:25:02 [ INFO] o.e.c.service.OrchestratorService - [99/1000] OK | Suplemento Alimentar Kids Chocolate Nutren 350g | Pão de Açúcar - Colinas | iFood | pao de acucar   colinas jardim das colinas | R$ n/d
+2026-05-22 21:25:02 [ INFO] o.e.c.service.OrchestratorService - [100/1000] OK | Kit Desodorizador Sanitário Caixa Acoplada Marine Pato 40g 2un | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 21:25:02 [ INFO] o.e.c.service.CsvWriterService - CSV salvo em: output/products_output.csv (100 registros)
+2026-05-22 21:25:02 [ INFO] o.e.c.service.OrchestratorService - [checkpoint] 100 registros salvos
+2026-05-22 22:02:32 [ INFO] o.e.c.CrawlerColetaApplication - Starting CrawlerColetaApplication using Java 17.0.3 with PID 23160 (C:\Users\Usuario\IdeaProjects\Crawler_Coleta\target\classes started by Usuario in C:\Users\Usuario\IdeaProjects\Crawler_Coleta)
+2026-05-22 22:02:32 [ INFO] o.e.c.CrawlerColetaApplication - No active profile set, falling back to 1 default profile: "default"
+2026-05-22 22:02:35 [ INFO] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-05-22 22:02:35 [ INFO] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-05-22 22:02:35 [ INFO] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-05-22 22:02:35 [ INFO] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.31]
+2026-05-22 22:02:35 [ INFO] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-05-22 22:02:35 [ INFO] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2918 ms
+2026-05-22 22:02:36 [ INFO] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-05-22 22:02:36 [ INFO] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-05-22 22:02:36 [ INFO] o.e.c.CrawlerColetaApplication - Started CrawlerColetaApplication in 5.924 seconds (process running for 7.623)
+2026-05-22 22:02:37 [ INFO] o.e.c.CrawlerColetaApplication - Iniciando Crawler iFood...
+2026-05-22 22:02:37 [ INFO] o.e.c.service.CsvReaderService - Total de URLs carregadas: 1000
+2026-05-22 22:02:37 [ INFO] o.e.c.service.OrchestratorService - === Iniciando coleta de 1000 URLs | 3 threads ===
+2026-05-22 22:02:38 [ INFO] o.e.c.service.OrchestratorService - [1/1000] OK | Tira Manchas em Pó Vanish Multi Power Oxi Action Refil Econômico Para Roupas Coloridas 1kg | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 22:02:38 [ INFO] o.e.c.service.OrchestratorService - [2/1000] OK | Desengordurante Spray Veja Cozinha Limão Oferta 500ml | Pão de Açúcar - Águas Claras | iFood | pao de acucar   aguas claras sul aguas claras | R$ n/d
+2026-05-22 22:02:38 [ INFO] o.e.c.service.OrchestratorService - [3/1000] OK | Carrefour Hiper - Giovani Gronchi | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:38 [ INFO] o.e.c.service.OrchestratorService - [4/1000] OK | Limpa Vidros Spray Vidrex Tradicional Veja Refil 500ml | Carrefour Hiper - Pamplona. | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 22:02:38 [ INFO] o.e.c.service.OrchestratorService - [5/1000] OK | Limpador Diluível Fresh Lemon Ajax 1l | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 22:02:38 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=dff7c649-3ed8-41c4-b865-304e130a7bb5
+2026-05-22 22:02:38 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/desativada-fenix---carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=8f02fa34-f635-4f30-b7f8-d5ba48eb28af
+2026-05-22 22:02:38 [ WARN] o.e.c.service.OrchestratorService - [6/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 22:02:38 [ WARN] o.e.c.service.OrchestratorService - [7/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 22:02:38 [ INFO] o.e.c.service.OrchestratorService - [8/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | FORTALEZA | R$ n/d
+2026-05-22 22:02:38 [ INFO] o.e.c.service.OrchestratorService - [9/1000] OK | Veja Limpeza Pesada 2x1 500ml Cloro Ativo | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 22:02:39 [ INFO] o.e.c.service.OrchestratorService - [10/1000] OK | Preservativo Lubrificado 3 Unidades - Jontex | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 22:02:39 [ INFO] o.e.c.service.OrchestratorService - [11/1000] OK | Raia - Vila Olimpia - B - 403 | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:39 [ INFO] o.e.c.service.OrchestratorService - [12/1000] OK | Drogaria São Paulo - Clodomiro Amazonas | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:39 [ INFO] o.e.c.service.OrchestratorService - [13/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:39 [ INFO] o.e.c.service.OrchestratorService - [14/1000] OK | Limpador Para Banheiro X14 Tira Limo Refil Veja 500ml | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 22:02:39 [ INFO] o.e.c.service.OrchestratorService - [15/1000] OK | Sustagen Senior Complemento Alimentar 50+ Sem Sabor Lata 740g | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 22:02:39 [ INFO] o.e.c.service.OrchestratorService - [16/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:39 [ INFO] o.e.c.service.OrchestratorService - [17/1000] OK | Drogaria São Paulo - Clodomiro Amazonas | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:39 [ INFO] o.e.c.service.OrchestratorService - [18/1000] OK | Preservativo Intimo Mais Fino 16 Unidades  Jontex Sensitive | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 22:02:39 [ INFO] o.e.c.service.OrchestratorService - [19/1000] OK | Preservativo Camisinha Jontex Sensitive Leve 8 Pague 7 | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 22:02:39 [ INFO] o.e.c.service.OrchestratorService - [20/1000] OK | Fórmula Infantil Ninho Fases 1+ Nestlé 1 a 3 Anos 800g | Pão de Açúcar - Campinas Souza | iFood | pao de acucar   campinas souza souzas | R$ n/d
+2026-05-22 22:02:40 [ INFO] o.e.c.service.OrchestratorService - [21/1000] OK | Bepantol Baby Creme 30g 15% Desconto | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 22:02:40 [ INFO] o.e.c.service.OrchestratorService - [22/1000] OK | Pão de Açúcar - Campinas Souza | CAMPINAS | iFood | CAMPINAS | R$ n/d
+2026-05-22 22:02:40 [ INFO] o.e.c.service.OrchestratorService - [23/1000] OK | Tira Manchas em Barra Vanish Roupas Brancas 75g | Carrefour Hiper - Porto Alegre | iFood | carrefour hiper   porto alegre partenon | R$ n/d
+2026-05-22 22:02:40 [ INFO] o.e.c.service.OrchestratorService - [24/1000] OK | Cera Fria Veet Pure & Fresh Pernas e Corpo 12un | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 22:02:40 [ INFO] o.e.c.service.OrchestratorService - [25/1000] OK | Limpador Perfumado Veja Águas do Maranhão 2L | Pão de Açúcar - Colinas | iFood | pao de acucar   colinas jardim das colinas | R$ n/d
+2026-05-22 22:02:40 [ INFO] o.e.c.service.OrchestratorService - [26/1000] OK | Formula Infantil Nan a.R. Espessar 800g | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 22:02:40 [ INFO] o.e.c.service.OrchestratorService - [27/1000] OK | Suplemento Alimentar Nutren Senior Chocolate 370g | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 22:02:40 [ INFO] o.e.c.service.OrchestratorService - [28/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | FORTALEZA | R$ n/d
+2026-05-22 22:02:40 [ INFO] o.e.c.service.OrchestratorService - [29/1000] OK | Pedra Sanitária Harpic Lavanda Super Economia 25g | Pão de Açúcar - Campinas Souza | iFood | pao de acucar   campinas souza souzas | R$ n/d
+2026-05-22 22:02:40 [ INFO] o.e.c.service.OrchestratorService - [30/1000] OK | Simeticona 125mg com 10 Cápsulas Gelatinosas Genérico Medley | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 22:02:40 [ INFO] o.e.c.service.OrchestratorService - [31/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | FORTALEZA | R$ n/d
+2026-05-22 22:02:40 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=6102fd84-9f7f-40cd-b1cc-581201bb29b1
+2026-05-22 22:02:40 [ WARN] o.e.c.service.OrchestratorService - [32/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 22:02:40 [ INFO] o.e.c.service.OrchestratorService - [33/1000] OK | Pão de Açúcar - Águas Claras | BRASILIA | iFood | BRASILIA | R$ n/d
+2026-05-22 22:02:41 [ INFO] o.e.c.service.OrchestratorService - [34/1000] OK | Preservativo Lubrificado 8 Unidades - Jontex | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 22:02:41 [ INFO] o.e.c.service.OrchestratorService - [35/1000] OK | Raia - Vila Olimpia - B - 403 | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:41 [ INFO] o.e.c.service.OrchestratorService - [36/1000] OK | Drogaria São Paulo - Clodomiro Amazonas | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:41 [ INFO] o.e.c.service.OrchestratorService - [37/1000] OK | Carrefour Hiper - Asa Norte | BRASILIA | iFood | BRASILIA | R$ n/d
+2026-05-22 22:02:41 [ INFO] o.e.c.service.OrchestratorService - [38/1000] OK | Limpador Perfumado Veja Gotas de Perfume Alecrim 100ml | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 22:02:41 [ INFO] o.e.c.service.OrchestratorService - [39/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | FORTALEZA | R$ n/d
+2026-05-22 22:02:41 [ INFO] o.e.c.service.OrchestratorService - [40/1000] OK | Preservativo Camisinha Olla Lubrificado Leve 8 Pague 6un | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 22:02:41 [ INFO] o.e.c.service.OrchestratorService - [41/1000] OK | Benegrip multi dia com 12 comprimidos | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 22:02:41 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/desativada-fenix---carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=065b4d0e-d9c3-4ac8-911d-10a8e8427d03
+2026-05-22 22:02:41 [ WARN] o.e.c.service.OrchestratorService - [42/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 22:02:41 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/desativada-fenix---carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=e7127cbf-c743-4f26-bbe3-74d681f95e0b
+2026-05-22 22:02:41 [ WARN] o.e.c.service.OrchestratorService - [43/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 22:02:41 [ INFO] o.e.c.service.OrchestratorService - [44/1000] OK | Suplemento Alimentar Nutren Kids Baunilha 350g | Carrefour Hiper - Porto Alegre | iFood | carrefour hiper   porto alegre partenon | R$ n/d
+2026-05-22 22:02:41 [ INFO] o.e.c.service.OrchestratorService - [45/1000] OK | Bloco Higiênico Harpic Lavanda 26g Oferta 2un | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 22:02:41 [ INFO] o.e.c.service.OrchestratorService - [46/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:42 [ INFO] o.e.c.service.OrchestratorService - [47/1000] OK | Raia - Vila Olimpia - B - 403 | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:42 [ INFO] o.e.c.service.OrchestratorService - [48/1000] OK | Desinfetante Power Action Lavanda Veja 500ml | Pão de Açúcar - Campinas Souza | iFood | pao de acucar   campinas souza souzas | R$ n/d
+2026-05-22 22:02:42 [ INFO] o.e.c.service.OrchestratorService - [49/1000] OK | Carrefour Hiper - Giovani Gronchi | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:42 [ INFO] o.e.c.service.OrchestratorService - [50/1000] OK | Limpador Multiuso Veja Gold Original 750ml Embalagem Econômica | Pão de Açúcar - Colinas | iFood | pao de acucar   colinas jardim das colinas | R$ n/d
+2026-05-22 22:02:42 [ INFO] o.e.c.service.OrchestratorService - [51/1000] OK | Limpador Perfumado Águas Maranhenses Veja 1l | Pão de Açúcar - Águas Claras | iFood | pao de acucar   aguas claras sul aguas claras | R$ n/d
+2026-05-22 22:02:42 [ INFO] o.e.c.service.OrchestratorService - [52/1000] OK | Complemento alimentar sustagen adultos+ sabor morango lata 400g | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 22:02:42 [ INFO] o.e.c.service.OrchestratorService - [53/1000] OK | Limpa Vidros Spray Vidrex Cristal Veja 500ml | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 22:02:42 [ INFO] o.e.c.service.OrchestratorService - [54/1000] OK | Limpa Vidros Spray Vidrex Tradicional Veja 500ml | Carrefour Hiper - Porto Alegre | iFood | carrefour hiper   porto alegre partenon | R$ n/d
+2026-05-22 22:02:42 [ INFO] o.e.c.service.OrchestratorService - [55/1000] OK | Pomada Baby 120g | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 22:02:42 [ INFO] o.e.c.service.OrchestratorService - [56/1000] OK | Sustagen chocolate 400g | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 22:02:42 [ INFO] o.e.c.service.OrchestratorService - [57/1000] OK | Tira Manchas Em Pó Crystal White Oxi Action Para Roupas Brancas Vanish 240g Refil Econômico | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 22:02:42 [ INFO] o.e.c.service.OrchestratorService - [58/1000] OK | Limpador Desengordurante Limão Veja 500ml | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 22:02:42 [ INFO] o.e.c.service.OrchestratorService - [59/1000] OK | Advil Ibuprofeno 400mg 16 Cápsulas | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 22:02:42 [ INFO] o.e.c.service.OrchestratorService - [60/1000] OK | Drogaria São Paulo - Clodomiro Amazonas | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:42 [ INFO] o.e.c.service.OrchestratorService - [61/1000] OK | Preservativo Largo e Extra Fino 6 Un - Jontex Xl Sensitive | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 22:02:42 [ INFO] o.e.c.service.OrchestratorService - [62/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:43 [ INFO] o.e.c.service.OrchestratorService - [63/1000] OK | Raia - Vila Olimpia - B - 403 | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:43 [ INFO] o.e.c.service.OrchestratorService - [64/1000] OK | Complemento Alimentar Sabor Chocolate Sustagen Kids 190g | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 22:02:43 [ INFO] o.e.c.service.OrchestratorService - [65/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | FORTALEZA | R$ n/d
+2026-05-22 22:02:43 [ INFO] o.e.c.service.OrchestratorService - [66/1000] OK | Preservativo com Sensação de Não Usar Nada - 8 Uni Prudence | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 22:02:43 [ INFO] o.e.c.service.OrchestratorService - [67/1000] OK | Luftagastro Sachê Líquido 12un 10ml Cada | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 22:02:43 [ INFO] o.e.c.service.OrchestratorService - [68/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | FORTALEZA | R$ n/d
+2026-05-22 22:02:43 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/desativada-fenix---carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=803279c4-0808-47d9-8338-f3aee99b2252
+2026-05-22 22:02:43 [ WARN] o.e.c.service.OrchestratorService - [69/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 22:02:43 [ INFO] o.e.c.service.OrchestratorService - [70/1000] OK | Suplemento Alimentar Nutren Senior Chocolate 370g | Carrefour Hiper - Pamplona. | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 22:02:43 [ INFO] o.e.c.service.OrchestratorService - [71/1000] OK | Novalgina dipirona sódica 1g com 10 comprimidos | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 22:02:43 [ INFO] o.e.c.service.OrchestratorService - [72/1000] OK | Limpador Diluível Ajax Fresh Lemon 1000ml | Pão de Açúcar - Colinas | iFood | pao de acucar   colinas jardim das colinas | R$ n/d
+2026-05-22 22:02:43 [ INFO] o.e.c.service.OrchestratorService - [73/1000] OK | Drogaria São Paulo - Clodomiro Amazonas | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:43 [ INFO] o.e.c.service.OrchestratorService - [74/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | FORTALEZA | R$ n/d
+2026-05-22 22:02:43 [ INFO] o.e.c.service.OrchestratorService - [75/1000] OK | Limpador Cozinha Removedor de Gorduras Cif 500ml | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 22:02:44 [ INFO] o.e.c.service.OrchestratorService - [76/1000] OK | Raia - Vila Olimpia - B - 403 | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:44 [ INFO] o.e.c.service.OrchestratorService - [77/1000] OK | Limpador Veja Limpeza Pesada Cloro Ativo 1l Oferta | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 22:02:44 [ INFO] o.e.c.service.OrchestratorService - [78/1000] OK | Detergente Sanitário Bloco Para Caixa Acoplada Marine Pato 40g | Pão de Açúcar - Águas Claras | iFood | pao de acucar   aguas claras sul aguas claras | R$ n/d
+2026-05-22 22:02:44 [ INFO] o.e.c.service.OrchestratorService - [79/1000] OK | Limpador Veja Antibac Oxi Ativo 500ml Spray Oferta | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 22:02:44 [ INFO] o.e.c.service.OrchestratorService - [80/1000] OK | Carrefour Hiper - Asa Norte | BRASILIA | iFood | BRASILIA | R$ n/d
+2026-05-22 22:02:44 [ INFO] o.e.c.service.OrchestratorService - [81/1000] OK | Limpador Tradicional Fresh Ajax 500ml | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 22:02:44 [ INFO] o.e.c.service.OrchestratorService - [82/1000] OK | Complemento Alimentar Sustagen Kids Chocolate Lata 350g | Pão de Açúcar - Águas Claras | iFood | pao de acucar   aguas claras sul aguas claras | R$ n/d
+2026-05-22 22:02:44 [ INFO] o.e.c.service.OrchestratorService - [83/1000] OK | Complemento Alimentar Sustagen Kids Sabor Baunilha 350g | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 22:02:44 [ INFO] o.e.c.service.OrchestratorService - [84/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:44 [ INFO] o.e.c.service.OrchestratorService - [85/1000] OK | Limpador Limpeza Pesada Bicarbonato Com Álcool Limão Veja Power Fusion Frasco 950ml | Pão de Açúcar - Campinas Souza | iFood | pao de acucar   campinas souza souzas | R$ n/d
+2026-05-22 22:02:44 [ INFO] o.e.c.service.OrchestratorService - [86/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | FORTALEZA | R$ n/d
+2026-05-22 22:02:44 [ INFO] o.e.c.service.OrchestratorService - [87/1000] OK | Desinfetante Sanitário em Gel Harpic Marine 750ml | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 22:02:45 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/desativada-fenix---carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=c875b928-b9ae-4e0e-86a7-be4af0a0b046
+2026-05-22 22:02:45 [ WARN] o.e.c.service.OrchestratorService - [88/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 22:02:45 [ INFO] o.e.c.service.OrchestratorService - [89/1000] OK | Drogaria São Paulo - Clodomiro Amazonas | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:45 [ INFO] o.e.c.service.OrchestratorService - [90/1000] OK | Limpador Banheiro Sem Cloro Cif Gatilho 500ml | Carrefour Hiper - Pamplona. | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 22:02:45 [ INFO] o.e.c.service.OrchestratorService - [91/1000] OK | Limpador Perfumado Concentrado Água Marinha Veja Gotas de Perfume Frasco 100ml | Pão de Açúcar - Colinas | iFood | pao de acucar   colinas jardim das colinas | R$ n/d
+2026-05-22 22:02:45 [ INFO] o.e.c.service.OrchestratorService - [92/1000] OK | Carrefour Hiper - Giovani Gronchi | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:45 [ INFO] o.e.c.service.OrchestratorService - [93/1000] OK | Super Desengordurante Veja Power Gel Laranja 500ml | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 22:02:45 [ INFO] o.e.c.service.OrchestratorService - [94/1000] OK | Detergente Para Lava Louças em Tabletes Finish Quantum All In 1 com 26 Unidades | Carrefour Hiper - Porto Alegre | iFood | carrefour hiper   porto alegre partenon | R$ n/d
+2026-05-22 22:02:45 [ INFO] o.e.c.service.OrchestratorService - [95/1000] OK | Pedra Sanitária Harpic Aroma Plus Cloro 1un | Carrefour Hiper - Porto Alegre | iFood | carrefour hiper   porto alegre partenon | R$ n/d
+2026-05-22 22:02:45 [ INFO] o.e.c.service.OrchestratorService - [96/1000] OK | Presevativo Prudence Efeito Retardante Leve 8 Pague 6 | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 22:02:45 [ INFO] o.e.c.service.OrchestratorService - [97/1000] OK | Limpa Vidro Veja Vidrex Tradicional 500ml | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 22:02:45 [ INFO] o.e.c.service.OrchestratorService - [98/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | FORTALEZA | R$ n/d
+2026-05-22 22:02:45 [ INFO] o.e.c.service.OrchestratorService - [99/1000] OK | Suplemento Alimentar Kids Chocolate Nutren 350g | Pão de Açúcar - Colinas | iFood | pao de acucar   colinas jardim das colinas | R$ n/d
+2026-05-22 22:02:45 [ INFO] o.e.c.service.OrchestratorService - [100/1000] OK | Kit Desodorizador Sanitário Caixa Acoplada Marine Pato 40g 2un | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 22:02:45 [ INFO] o.e.c.service.CsvWriterService - CSV salvo em: output/products_output.csv (100 registros)
+2026-05-22 22:02:45 [ INFO] o.e.c.service.OrchestratorService - [checkpoint] 100 registros salvos
+2026-05-22 22:02:46 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/desativada-fenix---carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=1b8158af-6ebd-4da0-a1eb-b273c621c007
+2026-05-22 22:02:46 [ WARN] o.e.c.service.OrchestratorService - [101/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 22:02:46 [ INFO] o.e.c.service.OrchestratorService - [102/1000] OK | Preservativo Masculino Olla Máxima Sensação 2 Unidades | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 22:02:46 [ INFO] o.e.c.service.OrchestratorService - [103/1000] OK | Carrefour Hiper - Asa Norte | BRASILIA | iFood | BRASILIA | R$ n/d
+2026-05-22 22:02:46 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/desativada-fenix---carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=e33c0a37-0628-4666-9b79-659b2e78113a
+2026-05-22 22:02:46 [ WARN] o.e.c.service.OrchestratorService - [104/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 22:02:46 [ INFO] o.e.c.service.OrchestratorService - [105/1000] OK | Detergente Para Lava Louças em Tabletes Finish Com 30un | Carrefour Hiper - Pamplona. | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 22:02:46 [ INFO] o.e.c.service.OrchestratorService - [106/1000] OK | Pedra Perfumada Harpic Flores da Primavera 1un | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 22:02:46 [ INFO] o.e.c.service.OrchestratorService - [107/1000] OK | Lysoform Aerosol Original 360ml | Carrefour Hiper - Pamplona. | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 22:02:46 [ INFO] o.e.c.service.OrchestratorService - [108/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | FORTALEZA | R$ n/d
+2026-05-22 22:02:46 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=d9d879a6-6500-4a8c-9054-2bdf2fcf6276
+2026-05-22 22:02:46 [ WARN] o.e.c.service.OrchestratorService - [109/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 22:02:46 [ INFO] o.e.c.service.OrchestratorService - [110/1000] OK | Pedra Perfumada Harpic Lavanda 2un | Carrefour Hiper - Porto Alegre | iFood | carrefour hiper   porto alegre partenon | R$ n/d
+2026-05-22 22:02:46 [ INFO] o.e.c.service.OrchestratorService - [111/1000] OK | Limpador Veja Desengordura Rápido Limão 500ml Oferta | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 22:02:46 [ INFO] o.e.c.service.OrchestratorService - [112/1000] OK | Suplemento adulto ensure em pó sabor chocolate 400g | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 22:02:46 [ INFO] o.e.c.service.OrchestratorService - [113/1000] OK | Drogaria São Paulo - Clodomiro Amazonas | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:46 [ INFO] o.e.c.service.OrchestratorService - [114/1000] OK | Jontex Neutro Lubrificante Íntimo Jontex Neutro - Sem Sabor - 50g | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 22:02:46 [ INFO] o.e.c.service.OrchestratorService - [115/1000] OK | Preservativo com Sensação de Não Usar Nada - 8 Uni Prudence | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 22:02:46 [ INFO] o.e.c.service.OrchestratorService - [116/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | FORTALEZA | R$ n/d
+2026-05-22 22:02:46 [ INFO] o.e.c.service.OrchestratorService - [117/1000] OK | Carrefour Hiper - Giovani Gronchi | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:46 [ INFO] o.e.c.service.OrchestratorService - [118/1000] OK | Vanish Liquido Gel Mult-Uso Pink Sache 200ml | Pão de Açúcar - Águas Claras | iFood | pao de acucar   aguas claras sul aguas claras | R$ n/d
+2026-05-22 22:02:46 [ INFO] o.e.c.service.OrchestratorService - [119/1000] OK | Preservativo Sem Látex - Olla Prazer da Pele | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 22:02:47 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/desativada-fenix---carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=f0513ee2-64ab-4439-85d0-e4feaff06f30
+2026-05-22 22:02:47 [ WARN] o.e.c.service.OrchestratorService - [120/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 22:02:47 [ INFO] o.e.c.service.OrchestratorService - [121/1000] OK | Lysoform Aerosol Original 360ml | Pão de Açúcar - Águas Claras | iFood | pao de acucar   aguas claras sul aguas claras | R$ n/d
+2026-05-22 22:02:47 [ INFO] o.e.c.service.OrchestratorService - [122/1000] OK | Pão de Açúcar - Águas Claras | BRASILIA | iFood | BRASILIA | R$ n/d
+2026-05-22 22:02:47 [ INFO] o.e.c.service.OrchestratorService - [123/1000] OK | Carrefour Hiper - Asa Norte | BRASILIA | iFood | BRASILIA | R$ n/d
+2026-05-22 22:02:47 [ INFO] o.e.c.service.OrchestratorService - [124/1000] OK | Limpador Desengordurante Limão Veja 500ml | Pão de Açúcar - Campinas Souza | iFood | pao de acucar   campinas souza souzas | R$ n/d
+2026-05-22 22:02:47 [ INFO] o.e.c.service.OrchestratorService - [125/1000] OK | Carrefour Hiper - Giovani Gronchi | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:47 [ INFO] o.e.c.service.OrchestratorService - [126/1000] OK | Suplemento Alimentar Nutren Senior Café com Leite 370g | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 22:02:47 [ INFO] o.e.c.service.OrchestratorService - [127/1000] OK | Creme Depilatório Corporal Argan Oil Depiroll Embalagem 100g | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 22:02:47 [ INFO] o.e.c.service.OrchestratorService - [128/1000] OK | Carrefour Hiper - Giovani Gronchi | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:47 [ INFO] o.e.c.service.OrchestratorService - [129/1000] OK | Suplemento Adulto Ensure em Pó Sabor Chocolate 400g | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 22:02:47 [ INFO] o.e.c.service.OrchestratorService - [130/1000] OK | Tira Manchas Em Pó Oxi Action Para Roupas Coloridas Refil Econômico Vanish 400g | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 22:02:47 [ INFO] o.e.c.service.OrchestratorService - [131/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:47 [ INFO] o.e.c.service.OrchestratorService - [132/1000] OK | Pão de Açúcar - Águas Claras | BRASILIA | iFood | BRASILIA | R$ n/d
+2026-05-22 22:02:47 [ INFO] o.e.c.service.OrchestratorService - [133/1000] OK | Pão de Açúcar - Colinas | SAO JOSE DOS CAMPOS | iFood | SAO JOSE DOS CAMPOS | R$ n/d
+2026-05-22 22:02:47 [ INFO] o.e.c.service.OrchestratorService - [134/1000] OK | Limpador Veja Limpeza Pesada Original 2l | Pão de Açúcar - Colinas | iFood | pao de acucar   colinas jardim das colinas | R$ n/d
+2026-05-22 22:02:47 [ INFO] o.e.c.service.OrchestratorService - [135/1000] OK | Carrefour Hiper - Asa Norte | BRASILIA | iFood | BRASILIA | R$ n/d
+2026-05-22 22:02:48 [ INFO] o.e.c.service.OrchestratorService - [136/1000] OK | Pastilhas Para Garganta Strepsils Sabor Laranja Sem Acucar Caixa com 8 Pastilhas | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 22:02:48 [ INFO] o.e.c.service.OrchestratorService - [137/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:48 [ INFO] o.e.c.service.OrchestratorService - [138/1000] OK | Limpa Vidros Veja Vidrex Tradicional 500ml Spray | Pão de Açúcar - Campinas Souza | iFood | pao de acucar   campinas souza souzas | R$ n/d
+2026-05-22 22:02:48 [ INFO] o.e.c.service.OrchestratorService - [139/1000] OK | Tira Manchas em Pó Vanish Multi Power Oxi Action Refil Econômico Para Roupas Coloridas 1kg | Pão de Açúcar - Colinas | iFood | pao de acucar   colinas jardim das colinas | R$ n/d
+2026-05-22 22:02:48 [ INFO] o.e.c.service.OrchestratorService - [140/1000] OK | Limpador Limpeza Pesada Bicarbonato Com Álcool Limão Veja Power Fusion Frasco 950ml | Carrefour Hiper - Pamplona. | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 22:02:48 [ INFO] o.e.c.service.OrchestratorService - [141/1000] OK | Desodorizador Sanitário Bloco Para Caixa Acoplada Acqua Marine Harpic Leve 3 Pague 2 Unidades | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 22:02:48 [ INFO] o.e.c.service.OrchestratorService - [142/1000] OK | Analgésico nuromol 6 comprimidos - ibuprofeno e paracetamol | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 22:02:48 [ INFO] o.e.c.service.OrchestratorService - [143/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:48 [ INFO] o.e.c.service.OrchestratorService - [144/1000] OK | Preservativo Camisinha Olla Play 6un | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 22:02:48 [ INFO] o.e.c.service.OrchestratorService - [145/1000] OK | Suplemento Adulto Ensure em Pó Sabor Chocolate 400g | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 22:02:48 [ INFO] o.e.c.service.OrchestratorService - [146/1000] OK | Fórmula Infantil Para Lactentes 0 A 6 Meses Nan Supreme Pro Lata 800g | Pão de Açúcar - Águas Claras | iFood | pao de acucar   aguas claras sul aguas claras | R$ n/d
+2026-05-22 22:02:48 [ INFO] o.e.c.service.OrchestratorService - [147/1000] OK | Carrefour Hiper - Giovani Gronchi | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:48 [ INFO] o.e.c.service.OrchestratorService - [148/1000] OK | Veja Limpeza Pesada 2x1 500ml Cloro Ativo | Pão de Açúcar - Campinas Souza | iFood | pao de acucar   campinas souza souzas | R$ n/d
+2026-05-22 22:02:48 [ INFO] o.e.c.service.OrchestratorService - [149/1000] OK | Pão de Açúcar - Campinas Souza | CAMPINAS | iFood | CAMPINAS | R$ n/d
+2026-05-22 22:02:48 [ INFO] o.e.c.service.OrchestratorService - [150/1000] OK | Tira Manchas em Pó Vanish Multi Power Oxi Action 900g para Roupas Coloridas com 25% de Desconto | Pão de Açúcar - Águas Claras | iFood | pao de acucar   aguas claras sul aguas claras | R$ n/d
+2026-05-22 22:02:48 [ INFO] o.e.c.service.OrchestratorService - [151/1000] OK | Suplemento Alimentar Kids Chocolate Nutren 350g | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 22:02:48 [ INFO] o.e.c.service.OrchestratorService - [152/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:48 [ INFO] o.e.c.service.OrchestratorService - [153/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:48 [ INFO] o.e.c.service.OrchestratorService - [154/1000] OK | Sustagen Kids Morango Sustagen 380g | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 22:02:48 [ INFO] o.e.c.service.OrchestratorService - [155/1000] OK | Drogaria São Paulo - Clodomiro Amazonas | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:48 [ INFO] o.e.c.service.OrchestratorService - [156/1000] OK | Tylenol 750mg  20 Comprimidos  Alívio Rápido da Dor E Febre | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 22:02:48 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=7caea9b6-fa2d-4222-badd-863aa357ceaa
+2026-05-22 22:02:48 [ WARN] o.e.c.service.OrchestratorService - [157/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 22:02:48 [ INFO] o.e.c.service.OrchestratorService - [158/1000] OK | Limpador Multiuso Clássico Ypê 500ml | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 22:02:48 [ INFO] o.e.c.service.OrchestratorService - [159/1000] OK | Limpador Multiuso Perfumado Jojo Moderna E Poderosa Veja 500ml | Pão de Açúcar - Colinas | iFood | pao de acucar   colinas jardim das colinas | R$ n/d
+2026-05-22 22:02:48 [ INFO] o.e.c.service.OrchestratorService - [160/1000] OK | Desinfetante Sanitário em Gel Harpic Marine 750ml | Pão de Açúcar - Campinas Souza | iFood | pao de acucar   campinas souza souzas | R$ n/d
+2026-05-22 22:02:48 [ INFO] o.e.c.service.OrchestratorService - [161/1000] OK | Drogaria São Paulo - Clodomiro Amazonas | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:48 [ INFO] o.e.c.service.OrchestratorService - [162/1000] OK | Limpador Veja Desengordura Rápido Limão 500ml Spray Oferta | Pão de Açúcar - Campinas Souza | iFood | pao de acucar   campinas souza souzas | R$ n/d
+2026-05-22 22:02:48 [ INFO] o.e.c.service.OrchestratorService - [163/1000] OK | Pedra Perfumada Harpic Flores da Primavera 1un | Carrefour Hiper - Pamplona. | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 22:02:48 [ INFO] o.e.c.service.OrchestratorService - [164/1000] OK | Fórmula Infantil Ninho Fases 1+ Nestlé 1 a 3 Anos 800g | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 22:02:48 [ INFO] o.e.c.service.OrchestratorService - [165/1000] OK | Limpa Vidros Spray Vidrex Tradicional Veja 500ml | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 22:02:48 [ INFO] o.e.c.service.OrchestratorService - [166/1000] OK | Tira Manchas em Barra Vanish Roupas Brancas 75g | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 22:02:48 [ INFO] o.e.c.service.OrchestratorService - [167/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | FORTALEZA | R$ n/d
+2026-05-22 22:02:48 [ INFO] o.e.c.service.OrchestratorService - [168/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:48 [ INFO] o.e.c.service.OrchestratorService - [169/1000] OK | Limpador Veja Multiuso Floral 500ml Oferta | Carrefour Hiper - Pamplona. | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 22:02:48 [ INFO] o.e.c.service.OrchestratorService - [170/1000] OK | Carrefour Hiper - Giovani Gronchi | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:48 [ INFO] o.e.c.service.OrchestratorService - [171/1000] OK | Drogaria São Paulo - Clodomiro Amazonas | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:48 [ INFO] o.e.c.service.OrchestratorService - [172/1000] OK | Carrefour Hiper - Giovani Gronchi | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:48 [ INFO] o.e.c.service.OrchestratorService - [173/1000] OK | Carrefour Hiper - Asa Norte | BRASILIA | iFood | BRASILIA | R$ n/d
+2026-05-22 22:02:48 [ INFO] o.e.c.service.OrchestratorService - [174/1000] OK | Preservativo jontex sensitive com 3 unidades | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 22:02:48 [ INFO] o.e.c.service.OrchestratorService - [175/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:49 [ INFO] o.e.c.service.OrchestratorService - [176/1000] OK | Raia - Vila Olimpia - B - 403 | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:49 [ INFO] o.e.c.service.OrchestratorService - [177/1000] OK | Limpa Vidros Spray Vidrex Cristal Veja 500ml | Pão de Açúcar - Águas Claras | iFood | pao de acucar   aguas claras sul aguas claras | R$ n/d
+2026-05-22 22:02:49 [ INFO] o.e.c.service.OrchestratorService - [178/1000] OK | Limpa Vidros Spray Veja Vidrex Cristal Refil 500ml | Pão de Açúcar - Águas Claras | iFood | pao de acucar   aguas claras sul aguas claras | R$ n/d
+2026-05-22 22:02:49 [ INFO] o.e.c.service.OrchestratorService - [179/1000] OK | Drogaria São Paulo - Clodomiro Amazonas | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:49 [ INFO] o.e.c.service.OrchestratorService - [180/1000] OK | Complemento Alimentar 50+ Sustagen Senior Baunilha 370g | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 22:02:49 [ INFO] o.e.c.service.OrchestratorService - [181/1000] OK | Limpador Cremoso Original Cif 250ml | Pão de Açúcar - Colinas | iFood | pao de acucar   colinas jardim das colinas | R$ n/d
+2026-05-22 22:02:49 [ INFO] o.e.c.service.OrchestratorService - [182/1000] OK | Tira Manchas Líquido Multiuso Para Roupas Coloridas Vanish Embalagem Econômica 1,2l | Pão de Açúcar - Colinas | iFood | pao de acucar   colinas jardim das colinas | R$ n/d
+2026-05-22 22:02:49 [ INFO] o.e.c.service.OrchestratorService - [183/1000] OK | Limpador Limpeza Pesada com Bicarbonato e Álcool Limão Veja Power Fusion Frasco 500ml | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 22:02:50 [ INFO] o.e.c.service.OrchestratorService - [184/1000] OK | Preservativo Anatômico Sem Uso de Látex Jontex Pele com Pele | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 22:02:50 [ INFO] o.e.c.service.OrchestratorService - [185/1000] OK | Preservativo com Efeito Retardante - Olla - 6 Unidades | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 22:02:50 [ INFO] o.e.c.service.OrchestratorService - [186/1000] OK | Pastilha Adesiva Sanitária Marine Harpic 3un | Carrefour Hiper - Pamplona. | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 22:02:50 [ INFO] o.e.c.service.OrchestratorService - [187/1000] OK | Tira Manchas Líquido Multiuso Para Roupas Coloridas Vanish Embalagem Econômica 1,2l | Carrefour Hiper - Porto Alegre | iFood | carrefour hiper   porto alegre partenon | R$ n/d
+2026-05-22 22:02:50 [ INFO] o.e.c.service.OrchestratorService - [188/1000] OK | Luftal Gotas Simeticona Antigases 75mg/Ml 30ml | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 22:02:50 [ INFO] o.e.c.service.OrchestratorService - [189/1000] OK | Carrefour Hiper - Giovani Gronchi | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:50 [ INFO] o.e.c.service.OrchestratorService - [190/1000] OK | Tira Limo Veja Banheiro X14 500ml | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 22:02:50 [ INFO] o.e.c.service.OrchestratorService - [191/1000] OK | Preservatico Prudence Ultra Sensível Leve 8 Pague 6 | Carrefour Hiper - Pamplona. | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 22:02:50 [ INFO] o.e.c.service.OrchestratorService - [192/1000] OK | Creme Tratamento de Assaduras Dermodex Nistatina + Oxido de Zinco 60g | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 22:02:50 [ INFO] o.e.c.service.OrchestratorService - [193/1000] OK | Desinfetante Multisuperficies Power Action Lavanda Veja 1l | Pão de Açúcar - Colinas | iFood | pao de acucar   colinas jardim das colinas | R$ n/d
+2026-05-22 22:02:50 [ INFO] o.e.c.service.OrchestratorService - [194/1000] OK | Cloro Gel Original Vim 700ml | Carrefour Hiper - Pamplona. | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 22:02:50 [ INFO] o.e.c.service.OrchestratorService - [195/1000] OK | Limpador Sanitário Gel Marine Pato 500ml | Pão de Açúcar - Águas Claras | iFood | pao de acucar   aguas claras sul aguas claras | R$ n/d
+2026-05-22 22:02:50 [ INFO] o.e.c.service.OrchestratorService - [196/1000] OK | Analgésico Tylenol Cartucho 750mg 10 Comprimidos | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 22:02:50 [ INFO] o.e.c.service.OrchestratorService - [197/1000] OK | Complemento Alimentar Sabor Chocolate Sustagen Kids 900g | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 22:02:50 [ INFO] o.e.c.service.OrchestratorService - [198/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:50 [ INFO] o.e.c.service.OrchestratorService - [199/1000] OK | Limpador Multiuso Perfumado Jojo Moderna E Poderosa Veja 500ml | Pão de Açúcar - Campinas Souza | iFood | pao de acucar   campinas souza souzas | R$ n/d
+2026-05-22 22:02:50 [ INFO] o.e.c.service.OrchestratorService - [200/1000] OK | Pomada Baby 60g | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 22:02:50 [ INFO] o.e.c.service.CsvWriterService - CSV salvo em: output/products_output.csv (200 registros)
+2026-05-22 22:02:50 [ INFO] o.e.c.service.OrchestratorService - [checkpoint] 200 registros salvos
+2026-05-22 22:02:50 [ INFO] o.e.c.service.OrchestratorService - [201/1000] OK | Preservativo Íntimo Mais Fino - 16 Unidades  Olla Sensitive | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 22:02:50 [ INFO] o.e.c.service.OrchestratorService - [202/1000] OK | Raia - Vila Olimpia - B - 403 | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:50 [ INFO] o.e.c.service.OrchestratorService - [203/1000] OK | Neutralizador De Odores Marcante & Envolvente Veja Perfumes Especiais Frasco 2l | Pão de Açúcar - Águas Claras | iFood | pao de acucar   aguas claras sul aguas claras | R$ n/d
+2026-05-22 22:02:50 [ INFO] o.e.c.service.OrchestratorService - [204/1000] OK | Raia - Vila Olimpia - B - 403 | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:51 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/desativada-fenix---carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=76c184bc-1df1-4b60-bec6-5f471b623b23
+2026-05-22 22:02:51 [ WARN] o.e.c.service.OrchestratorService - [205/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 22:02:51 [ INFO] o.e.c.service.OrchestratorService - [206/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:51 [ INFO] o.e.c.service.OrchestratorService - [207/1000] OK | Naldecon Pack Dia e Noite - Blíster 6 Comprimidos | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 22:02:51 [ INFO] o.e.c.service.OrchestratorService - [208/1000] OK | Preservativo Anatômico Sem Uso de Látex Jontex Pele com Pele | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 22:02:51 [ INFO] o.e.c.service.OrchestratorService - [209/1000] OK | Limpador Veja com Álcool Limpeza Pesada Original 500ml | Pão de Açúcar - Águas Claras | iFood | pao de acucar   aguas claras sul aguas claras | R$ n/d
+2026-05-22 22:02:51 [ INFO] o.e.c.service.OrchestratorService - [210/1000] OK | Preservativo Lubrificado 8 Unidades - Jontex | Carrefour Hiper - Pamplona. | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 22:02:51 [ INFO] o.e.c.service.OrchestratorService - [211/1000] OK | Raia - Vila Olimpia - B - 403 | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:51 [ INFO] o.e.c.service.OrchestratorService - [212/1000] OK | Limpador Veja Desengordura Rápido Limão 500ml Oferta | Carrefour Hiper - Pamplona. | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 22:02:51 [ INFO] o.e.c.service.OrchestratorService - [213/1000] OK | Desodorizador Sanitário Pastilha Adesiva Lavanda Pato 3un | Carrefour Hiper - Porto Alegre | iFood | carrefour hiper   porto alegre partenon | R$ n/d
+2026-05-22 22:02:51 [ INFO] o.e.c.service.OrchestratorService - [214/1000] OK | Multiuso Cremoso Original Cif 250ml | Pão de Açúcar - Colinas | iFood | pao de acucar   colinas jardim das colinas | R$ n/d
+2026-05-22 22:02:51 [ INFO] o.e.c.service.OrchestratorService - [215/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | FORTALEZA | R$ n/d
+2026-05-22 22:02:51 [ INFO] o.e.c.service.OrchestratorService - [216/1000] OK | Limpador Perfumado Veja Gotas de Perfume Alecrim 100ml | Carrefour Hiper - Pamplona. | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 22:02:51 [ INFO] o.e.c.service.OrchestratorService - [217/1000] OK | Dorflex uno para enxaqueca dipirona monoidratada 1g 10 comprimidos | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 22:02:51 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/desativada-fenix---carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=f1c41fc8-0612-451c-9b95-e650999459d5
+2026-05-22 22:02:51 [ WARN] o.e.c.service.OrchestratorService - [218/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 22:02:51 [ INFO] o.e.c.service.OrchestratorService - [219/1000] OK | Desinfetante Multiuso Power Fusion Coco Veja 500ml | Pão de Açúcar - Colinas | iFood | pao de acucar   colinas jardim das colinas | R$ n/d
+2026-05-22 22:02:51 [ INFO] o.e.c.service.OrchestratorService - [220/1000] OK | Limpador Multiuso Original Gold Veja 500ml | Carrefour Hiper - Pamplona. | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 22:02:51 [ INFO] o.e.c.service.OrchestratorService - [221/1000] OK | Preservativo Anatômico Sem Uso de Látex Jontex Pele com Pele | Carrefour Hiper - Pamplona. | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 22:02:51 [ INFO] o.e.c.service.OrchestratorService - [222/1000] OK | Carrefour Hiper - Giovani Gronchi | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:51 [ INFO] o.e.c.service.OrchestratorService - [223/1000] OK | Bloco Sanitário Caixa Acoplada Harpic Marine 2un | Pão de Açúcar - Águas Claras | iFood | pao de acucar   aguas claras sul aguas claras | R$ n/d
+2026-05-22 22:02:51 [ INFO] o.e.c.service.OrchestratorService - [224/1000] OK | Desinfetante Sanitário Líquido Power Plus Marine Harpic 500ml | Pão de Açúcar - Águas Claras | iFood | pao de acucar   aguas claras sul aguas claras | R$ n/d
+2026-05-22 22:02:51 [ INFO] o.e.c.service.OrchestratorService - [225/1000] OK | Preservativo Lubrificado 8 Unidades - Jontex | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 22:02:51 [ INFO] o.e.c.service.OrchestratorService - [226/1000] OK | Naldecon Noite com 24 Comprimidos | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 22:02:51 [ INFO] o.e.c.service.OrchestratorService - [227/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:52 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/desativada-fenix---carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=bacd1b01-6014-4dcc-97cc-68306f78af1f
+2026-05-22 22:02:52 [ WARN] o.e.c.service.OrchestratorService - [228/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 22:02:52 [ INFO] o.e.c.service.OrchestratorService - [229/1000] OK | Desinfetante Sanitário em Gel Harpic Marine 750ml | Pão de Açúcar - Águas Claras | iFood | pao de acucar   aguas claras sul aguas claras | R$ n/d
+2026-05-22 22:02:52 [ INFO] o.e.c.service.OrchestratorService - [230/1000] OK | Preservativo Ultra Fino -Leve 6 Pague 4olla Máxima Sensação | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 22:02:53 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/desativada-fenix---carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=d5194cc1-6d88-42cd-98a8-8aed970bf358
+2026-05-22 22:02:53 [ INFO] o.e.c.service.OrchestratorService - [231/1000] OK | Pastilha Adesiva Sanitária de Lavanda Embalagem Econômica Harpic com 5un | Pão de Açúcar - Colinas | iFood | pao de acucar   colinas jardim das colinas | R$ n/d
+2026-05-22 22:02:53 [ INFO] o.e.c.service.OrchestratorService - [232/1000] OK | Tira Manchas Em Pó Oxi Action Para Roupas Coloridas Vanish 240g Refil Econômico | Pão de Açúcar - Campinas Souza | iFood | pao de acucar   campinas souza souzas | R$ n/d
+2026-05-22 22:02:53 [ WARN] o.e.c.service.OrchestratorService - [233/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 22:02:53 [ INFO] o.e.c.service.OrchestratorService - [234/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | FORTALEZA | R$ n/d
+2026-05-22 22:02:54 [ INFO] o.e.c.service.OrchestratorService - [235/1000] OK | Tira Manchas Super Barra Para Roupas Coloridas Vanish 75g | Carrefour Hiper - Pamplona. | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 22:02:54 [ INFO] o.e.c.service.OrchestratorService - [236/1000] OK | Detergente Para Lava Louças em Pó Finish 1kg | Pão de Açúcar - Águas Claras | iFood | pao de acucar   aguas claras sul aguas claras | R$ n/d
+2026-05-22 22:02:54 [ INFO] o.e.c.service.OrchestratorService - [237/1000] OK | Carrefour Hiper - Giovani Gronchi | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:55 [ INFO] o.e.c.service.OrchestratorService - [238/1000] OK | Desinfetante Sanitário Harpic Cloro Ativo 750ml | Carrefour Hiper - Porto Alegre | iFood | carrefour hiper   porto alegre partenon | R$ n/d
+2026-05-22 22:02:55 [ INFO] o.e.c.service.OrchestratorService - [239/1000] OK | Dorflex uno dipirona monoidratada 1g com 20 comprimidos | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 22:02:55 [ INFO] o.e.c.service.OrchestratorService - [240/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:55 [ INFO] o.e.c.service.OrchestratorService - [241/1000] OK | Limpa Vidros Veja Vidrex Tradicional 500ml | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 22:02:56 [ INFO] o.e.c.service.OrchestratorService - [242/1000] OK | Suplemento Alimentar Nutren Senior 370g | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 22:02:56 [ INFO] o.e.c.service.OrchestratorService - [243/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | FORTALEZA | R$ n/d
+2026-05-22 22:02:56 [ INFO] o.e.c.service.OrchestratorService - [244/1000] OK | Preservativo blowtex skyn elite extrafino com 3 unidades | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 22:02:56 [ INFO] o.e.c.service.OrchestratorService - [245/1000] OK | Creme depilatório veet pure & fresh pele normal 200ml | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 22:02:57 [ INFO] o.e.c.service.OrchestratorService - [246/1000] OK | Desinfetante Pinho Sol Original 1l | Carrefour Hiper - Porto Alegre | iFood | carrefour hiper   porto alegre partenon | R$ n/d
+2026-05-22 22:02:57 [ INFO] o.e.c.service.OrchestratorService - [247/1000] OK | Preservativo Lubrificado Morango - 6 Unidades  Olla | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 22:02:57 [ INFO] o.e.c.service.OrchestratorService - [248/1000] OK | Pastilhas Para Garganta Strepsils Sabor Mel e Limão - Caixa 8 Pastilhas | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 22:02:58 [ INFO] o.e.c.service.OrchestratorService - [249/1000] OK | Preservativo Extra Fino 3 Unidades - Olla Sensitive | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 22:02:58 [ INFO] o.e.c.service.OrchestratorService - [250/1000] OK | Preservativo Prudence Lubrificado Leve 8 Pague 6 | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 22:02:58 [ INFO] o.e.c.service.OrchestratorService - [251/1000] OK | Drogaria São Paulo - Clodomiro Amazonas | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:58 [ INFO] o.e.c.service.OrchestratorService - [252/1000] OK | Raia - Vila Olimpia - B - 403 | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:59 [ INFO] o.e.c.service.OrchestratorService - [253/1000] OK | Raia - Vila Olimpia - B - 403 | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:02:59 [ INFO] o.e.c.service.OrchestratorService - [254/1000] OK | Fórmula Infantil Aptamil Premium 1 800g  06 Meses | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 22:02:59 [ INFO] o.e.c.service.OrchestratorService - [255/1000] OK | Fórmula Infantil Nestlé Nestogeno 2 800g | Pão de Açúcar - Colinas | iFood | pao de acucar   colinas jardim das colinas | R$ n/d
+2026-05-22 22:02:59 [ INFO] o.e.c.service.OrchestratorService - [256/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | FORTALEZA | R$ n/d
+2026-05-22 22:03:00 [ INFO] o.e.c.service.OrchestratorService - [257/1000] OK | Vanish Liquido Gel Mult-Uso Pink Sache 200ml | Pão de Açúcar - Colinas | iFood | pao de acucar   colinas jardim das colinas | R$ n/d
+2026-05-22 22:03:00 [ INFO] o.e.c.service.OrchestratorService - [258/1000] OK | Advil Ibuprofeno 400mg 8 Cápsulas | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 22:03:00 [ INFO] o.e.c.service.OrchestratorService - [259/1000] OK | Complemento Alimentar Sustagen Kids Sabor Baunilha - Sachê 700g | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 22:03:00 [ INFO] o.e.c.service.OrchestratorService - [260/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:03:01 [ INFO] o.e.c.service.OrchestratorService - [261/1000] OK | Drogaria São Paulo - Clodomiro Amazonas | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:03:02 [ INFO] o.e.c.service.OrchestratorService - [262/1000] OK | Benegrip com 20 comprimidos | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 22:03:02 [ INFO] o.e.c.service.OrchestratorService - [263/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:03:02 [ INFO] o.e.c.service.OrchestratorService - [264/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | FORTALEZA | R$ n/d
+2026-05-22 22:03:02 [ INFO] o.e.c.service.OrchestratorService - [265/1000] OK | Carrefour Hiper - Porto Alegre | PORTO ALEGRE | iFood | PORTO ALEGRE | R$ n/d
+2026-05-22 22:03:02 [ INFO] o.e.c.service.OrchestratorService - [266/1000] OK | Limpador Perfumado Lavanda Veja 30% 500ml | Pão de Açúcar - Colinas | iFood | pao de acucar   colinas jardim das colinas | R$ n/d
+2026-05-22 22:03:02 [ INFO] o.e.c.service.OrchestratorService - [267/1000] OK | Naldecon Noite com 4 Comprimidos | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 22:03:03 [ INFO] o.e.c.service.OrchestratorService - [268/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:03:03 [ INFO] o.e.c.service.OrchestratorService - [269/1000] OK | Simeticona Gotas 75mg/Ml 15ml | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 22:03:04 [ INFO] o.e.c.service.OrchestratorService - [270/1000] OK | Raia - Vila Olimpia - B - 403 | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:03:04 [ INFO] o.e.c.service.OrchestratorService - [271/1000] OK | Complemento Alimentar Sabor Baunilha Sustagen Kids 190g | Pão de Açúcar - Campinas Souza | iFood | pao de acucar   campinas souza souzas | R$ n/d
+2026-05-22 22:03:04 [ INFO] o.e.c.service.OrchestratorService - [272/1000] OK | Limpador Veja Limpeza Pesada Original 1l Oferta | Pão de Açúcar - Campinas Souza | iFood | pao de acucar   campinas souza souzas | R$ n/d
+2026-05-22 22:03:04 [ INFO] o.e.c.service.OrchestratorService - [273/1000] OK | Fórmula Infantil Nan Supreme 2 Hmo Nestlé 6 a 12 Meses 800g | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 22:03:04 [ INFO] o.e.c.service.OrchestratorService - [274/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:03:05 [ INFO] o.e.c.service.OrchestratorService - [275/1000] OK | Pastilha Adesiva Sanitária de Lavanda Embalagem Econômica Harpic com 5un | Carrefour Hiper - Porto Alegre | iFood | carrefour hiper   porto alegre partenon | R$ n/d
+2026-05-22 22:03:05 [ INFO] o.e.c.service.OrchestratorService - [276/1000] OK | Preservativo Lubrificado 3 Preservativos - Olla Play | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 22:03:06 [ INFO] o.e.c.service.OrchestratorService - [277/1000] OK | Preservativo blowtex skyn elite com 6 unidades | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 22:03:06 [ INFO] o.e.c.service.OrchestratorService - [278/1000] OK | Limpador de Limpeza Pesada Uso Direto Floral Veja 900ml | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 22:03:06 [ INFO] o.e.c.service.OrchestratorService - [279/1000] OK | Tira Manchas Resolv Pré Lavagem Para Roupas Coloridas Vanish 450ml | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 22:03:07 [ INFO] o.e.c.service.OrchestratorService - [280/1000] OK | Benegrip com 6 Comprimidos | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 22:03:07 [ INFO] o.e.c.service.OrchestratorService - [281/1000] OK | Luftal 40mg Reckitt Benckiser Caixa com 20 Comprimidos | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 22:03:07 [ INFO] o.e.c.service.OrchestratorService - [282/1000] OK | Carrefour Hiper - Giovani Gronchi | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:03:07 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/desativada-fenix---carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=c03c27d2-81b1-4b34-9488-51a8f24461f4
+2026-05-22 22:03:07 [ WARN] o.e.c.service.OrchestratorService - [283/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 22:03:08 [ INFO] o.e.c.service.OrchestratorService - [284/1000] OK | Limpador Para Limpeza Pesada Original Veja 1l | Pão de Açúcar - Águas Claras | iFood | pao de acucar   aguas claras sul aguas claras | R$ n/d
+2026-05-22 22:03:08 [ INFO] o.e.c.service.OrchestratorService - [285/1000] OK | Preservativo Ultra Fino Para uma Sensibilidade Maior Jontex | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 22:03:08 [ INFO] o.e.c.service.OrchestratorService - [286/1000] OK | Limpador Veja Antibac Oxi Ativo 500ml Spray Oferta | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 22:03:08 [ INFO] o.e.c.service.OrchestratorService - [287/1000] OK | Gel Lubrificante Íntimo a Base de Água - 50g  K-Med | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 22:03:09 [ INFO] o.e.c.service.OrchestratorService - [288/1000] OK | Limpador Multiuso Clássico Ypê 500ml | Pão de Açúcar - Águas Claras | iFood | pao de acucar   aguas claras sul aguas claras | R$ n/d
+2026-05-22 22:03:09 [ INFO] o.e.c.service.OrchestratorService - [289/1000] OK | Bepantol Baby Creme 30g 15% Desconto | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 22:03:09 [ INFO] o.e.c.service.OrchestratorService - [290/1000] OK | Limpador Veja Multiuso Campestre 500ml Oferta | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 22:03:09 [ INFO] o.e.c.service.OrchestratorService - [291/1000] OK | Luftal Gotas Simeticona Antigases 75mg/Ml 30ml | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 22:03:09 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/desativada-fenix---carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=41906ba2-eb05-40af-9575-6405d9dfda61
+2026-05-22 22:03:09 [ WARN] o.e.c.service.OrchestratorService - [292/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 22:03:10 [ INFO] o.e.c.service.OrchestratorService - [293/1000] OK | Limpador Multiuso Perfumado Jojo Moderna E Poderosa Veja 500ml | Carrefour Hiper - Porto Alegre | iFood | carrefour hiper   porto alegre partenon | R$ n/d
+2026-05-22 22:03:10 [ INFO] o.e.c.service.OrchestratorService - [294/1000] OK | Simeticona Gotas 75mg/Ml 15ml | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 22:03:10 [ INFO] o.e.c.service.OrchestratorService - [295/1000] OK | Pastilhas Para Garganta Strepsils Sabor Mel e Limão Caixa 16 Pastilhas | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 22:03:11 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/desativada-fenix---carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=d08630a0-4602-4fe9-b66d-8743b281fa0e
+2026-05-22 22:03:11 [ INFO] o.e.c.service.OrchestratorService - [296/1000] OK | Luftal Gel Caps Simeticona Antigases 125mg 20un | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 22:03:11 [ INFO] o.e.c.service.OrchestratorService - [297/1000] OK | Analgésico Nuromol 12 Comprimidos - Ibuprofeno e Paracetamol | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 22:03:11 [ WARN] o.e.c.service.OrchestratorService - [298/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 22:03:11 [ INFO] o.e.c.service.OrchestratorService - [299/1000] OK | Tira Manchas em Barra Vanish Roupas Brancas 75g | Carrefour Hiper - Pamplona. | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 22:03:11 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/desativada-fenix---carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=e61c46f1-6b27-48b6-a672-24ec55d7335b
+2026-05-22 22:03:11 [ WARN] o.e.c.service.OrchestratorService - [300/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 22:03:11 [ INFO] o.e.c.service.CsvWriterService - CSV salvo em: output/products_output.csv (300 registros)
+2026-05-22 22:03:11 [ INFO] o.e.c.service.OrchestratorService - [checkpoint] 300 registros salvos
+2026-05-22 22:03:11 [ INFO] o.e.c.service.OrchestratorService - [301/1000] OK | Pão de Açúcar - Águas Claras | BRASILIA | iFood | BRASILIA | R$ n/d
+2026-05-22 22:03:12 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/desativada-fenix---carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=3b5493ff-563f-43ef-a5ae-204fecd49042
+2026-05-22 22:03:12 [ INFO] o.e.c.service.OrchestratorService - [302/1000] OK | Fórmula Infantil Ninho Fases 1+ Nestlé 1 a 3 Anos 800g | Pão de Açúcar - Colinas | iFood | pao de acucar   colinas jardim das colinas | R$ n/d
+2026-05-22 22:03:12 [ WARN] o.e.c.service.OrchestratorService - [303/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 22:03:12 [ INFO] o.e.c.service.OrchestratorService - [304/1000] OK | Pedra Sanitária Harpic Lavanda Super Economia 25g | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 22:03:13 [ INFO] o.e.c.service.OrchestratorService - [305/1000] OK | Ciflogex mel limão com 12 pastilhas | Raia - Vila Olimpia - B - 403 | iFood | droga raia   vila olimpia   b   403 vl olimpia | R$ n/d
+2026-05-22 22:03:13 [ INFO] o.e.c.service.OrchestratorService - [306/1000] OK | Desinfetante Multisuperficies Power Action Pinho Veja 1l | Carrefour Hiper - Pamplona. | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 22:03:13 [ INFO] o.e.c.service.OrchestratorService - [307/1000] OK | Tira Manchas em Pó Multi Power Oxi Action Para Roupas Coloridas Vanish 450g | Carrefour Hiper - Porto Alegre | iFood | carrefour hiper   porto alegre partenon | R$ n/d
+2026-05-22 22:03:13 [ INFO] o.e.c.service.OrchestratorService - [308/1000] OK | Suplemento Nutricional Glucerna Pó Sabor Baunilha 400g | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 22:03:13 [ INFO] o.e.c.service.OrchestratorService - [309/1000] OK | Limpador Perfumado Veja Gotas de Perfume Cereja 100ml | Carrefour Hiper - Asa Norte | iFood | carrefour hiper   asa norte asa norte | R$ n/d
+2026-05-22 22:03:14 [ INFO] o.e.c.service.OrchestratorService - [310/1000] OK | Raia - Vila Olimpia - B - 403 | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:03:14 [ INFO] o.e.c.service.OrchestratorService - [311/1000] OK | Farmácias Pague Menos - 52 | FORTALEZA | iFood | FORTALEZA | R$ n/d
+2026-05-22 22:03:14 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/desativada-fenix---carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=2ed1ac39-6a52-43c9-af7a-21ecdfc35d94
+2026-05-22 22:03:14 [ WARN] o.e.c.service.OrchestratorService - [312/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 22:03:14 [ INFO] o.e.c.service.OrchestratorService - [313/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:03:15 [ INFO] o.e.c.service.OrchestratorService - [314/1000] OK | Detergente Para Lava Louças em Tabletes Finish Com 30un | Pão de Açúcar - Colinas | iFood | pao de acucar   colinas jardim das colinas | R$ n/d
+2026-05-22 22:03:15 [ INFO] o.e.c.service.OrchestratorService - [315/1000] OK | Pastilhas Para Garganta Strepsils Sabor Laranja Sem Açúcar Caixa 16 Pastilhas | Farmácias Pague Menos - 52 | iFood | farmacias pague menos   52 aldeota | R$ n/d
+2026-05-22 22:03:16 [ INFO] o.e.c.service.OrchestratorService - [316/1000] OK | Raia - Vila Olimpia - B - 403 | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:03:16 [ INFO] o.e.c.service.OrchestratorService - [317/1000] OK | Carrefour Hiper - Pamplona. | SAO PAULO | iFood | SAO PAULO | R$ n/d
+2026-05-22 22:03:16 [ INFO] o.e.c.service.OrchestratorService - [318/1000] OK | Luftal Gel Caps Simeticona Antigases 125mg 10un | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 22:03:16 [ INFO] o.e.c.service.OrchestratorService - [319/1000] OK | Preservativo Camisinha Jontex Sensitive Leve 8 Pague 7 | Drogaria São Paulo - Clodomiro Amazonas | iFood | drogaria sao paulo   clodomiro amazonas vila nova conceicao | R$ n/d
+2026-05-22 22:03:17 [ INFO] o.e.c.service.OrchestratorService - [320/1000] OK | Limpador Veja Multiuso Campestre 500ml Oferta | Carrefour Hiper - Giovani Gronchi | iFood | carrefour hiper   giovani gronchi vila andrade | R$ n/d
+2026-05-22 22:03:17 [ INFO] o.e.c.service.OrchestratorService - [321/1000] OK | Limpador Perfumado Veja Gotas de Perfume Lavanda 100ml | Carrefour Hiper - Pamplona. | iFood | carrefour hiper   pamplona jardim paulista | R$ n/d
+2026-05-22 22:03:17 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/desativada-fenix---carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=dfab087a-f0c5-407a-8126-ac0e3f649e60
+2026-05-22 22:03:17 [ WARN] o.e.c.service.OrchestratorService - [322/1000] HTTP_403 — Acesso bloqueado (HTTP 403)
+2026-05-22 22:03:17 [ INFO] o.e.c.service.OrchestratorService - [323/1000] OK | Limpador Multiuso Original Gold Veja 500ml | Pão de Açúcar - Campinas Souza | iFood | pao de acucar   campinas souza souzas | R$ n/d
+2026-05-22 22:03:17 [ WARN] o.e.c.service.IfoodCrawler - HTTP 403 para https://www.ifood.com.br/delivery/sao-paulo-sp/desativada-fenix---carrefour-hiper---pamplona-jardim-paulista/b06518dd-4c48-4e0e-8f19-277baaa0772f?item=1728e096-a360-42c2-a5f3-78c6b85eca82
+2026-05-22 22:03:17 [ WARN] o.e.c.service.OrchestratorService - [324/1000] HTTP_403 — Acesso bloqueado (HTTP 403)

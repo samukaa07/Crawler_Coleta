@@ -1,0 +1,30 @@
+spring:
+  application:
+    name: ifood-crawler
+
+# -------------------------------------------------------
+#  Configurações do Crawler — alteráveis sem recompilar
+# -------------------------------------------------------
+crawler:
+  input-file: input/urls.csv
+  output-file: output/products_output.csv
+
+  # Número de threads paralelas (ajuste conforme a máquina / limite do iFood)
+  threads: 3
+
+  # Timeout de cada requisição HTTP em ms
+  timeout-ms: 15000
+
+  # Pausa entre requisições consecutivas de uma mesma thread (ms)
+  delay-between-requests-ms: 300
+
+  retry:
+    max-attempts: 3
+    backoff-ms: 2000
+    multiplier: 2.0
+
+# -------------------------------------------------------
+#  Logging
+# -------------------------------------------------------
+logging:
+  config: classpath:logback-spring.xml
